@@ -587,6 +587,29 @@
         }
       ],
       "evidence_sha256": "c0607a047a820e9fe17fc0d7660925d4fb728313ba7509573c1d3f8fc43afc1e"
+    },
+    {
+      "slug": "evermind-ai-skillcorpus",
+      "entity": "EverMind-AI/SkillCorpus",
+      "canonical_url": "https://eval.kymatalabs.com/p/evermind-ai-skillcorpus/",
+      "repository": "https://github.com/EverMind-AI/SkillCorpus",
+      "summary": "Publisher description of EverMind-AI/SkillCorpus: Open-source infrastructure that turns scattered SKILL.md files into curated, retrieval-ready agent-skill corpora, with retrieval and evaluation tooling included. The saved 2026-11-28 catalog classified it under RAG Eval.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for RAG Eval work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-28T17:12:48.279813+00:00",
+      "reviewed_on": "2026-11-29",
+      "last_successful_source_commit": "3cea92dd4138054a7a5281ac56a7932c11d6d066",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-29 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/EverMind-AI/SkillCorpus/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "e91105d16c9fd9fbd5a670779ac0dc982f08073c1e41d81d56924f528ae0d00d",
+          "blob_sha": "bb38ca38f9f3f6a7a9af3d9b46fd4348dd73a337"
+        }
+      ],
+      "evidence_sha256": "e91105d16c9fd9fbd5a670779ac0dc982f08073c1e41d81d56924f528ae0d00d"
     }
   ],
   "retirements": [],
