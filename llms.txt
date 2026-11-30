@@ -2,8 +2,8 @@
 
 > The Eval Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-11-29T17:12:25.902002+00:00
-Current catalog records: 282
+Snapshot collected: 2026-11-30T21:41:37.482446+00:00
+Current catalog records: 281
 
 ## Sources and interpretation
 
@@ -23,8 +23,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 ## Current catalog sample
 
 - [ifixai-ai/iFixAi](https://eval.kymatalabs.com/p/ifixai-ai-ifixai/) — Red Teaming & Safety
-- [langfuse/langfuse](https://eval.kymatalabs.com/p/langfuse-langfuse/) — Observability
 - [Tencent/WeKnora](https://eval.kymatalabs.com/p/tencent-weknora/) — RAG Eval
+- [langfuse/langfuse](https://eval.kymatalabs.com/p/langfuse-langfuse/) — Observability
 - [mlflow/mlflow](https://eval.kymatalabs.com/p/mlflow-mlflow/) — Observability
 - [promptfoo/promptfoo](https://eval.kymatalabs.com/p/promptfoo-promptfoo/) — Red Teaming & Safety
 - [comet-ml/opik](https://eval.kymatalabs.com/p/comet-ml-opik/) — Observability
@@ -33,17 +33,18 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Arize-ai/phoenix](https://eval.kymatalabs.com/p/arize-ai-phoenix/) — Observability
 - [dataelement/bisheng](https://eval.kymatalabs.com/p/dataelement-bisheng/) — Observability
 - [vibrantlabsai/ragas](https://eval.kymatalabs.com/p/vibrantlabsai-ragas/) — Eval Frameworks
-- [ai-boost/awesome-prompts](https://eval.kymatalabs.com/p/ai-boost-awesome-prompts/) — Red Teaming & Safety
 - [NVIDIA/garak](https://eval.kymatalabs.com/p/nvidia-garak/) — Eval Frameworks
 - [oumi-ai/oumi](https://eval.kymatalabs.com/p/oumi-ai-oumi/) — Agent Eval
-- [Minglink/dsh-jailbreak-workflow](https://eval.kymatalabs.com/p/minglink-dsh-jailbreak-workflow/) — Red Teaming & Safety
+- [ai-boost/awesome-prompts](https://eval.kymatalabs.com/p/ai-boost-awesome-prompts/) — Red Teaming & Safety
 - [Tencent/AI-Infra-Guard](https://eval.kymatalabs.com/p/tencent-ai-infra-guard/) — Red Teaming & Safety
-- [open-compass/opencompass](https://eval.kymatalabs.com/p/open-compass-opencompass/) — Red Teaming & Safety
-- [traceloop/openllmetry](https://eval.kymatalabs.com/p/traceloop-openllmetry/) — Observability
-- [harbor-framework/harbor](https://eval.kymatalabs.com/p/harbor-framework-harbor/) — Agent Eval
 - [gepa-ai/gepa](https://eval.kymatalabs.com/p/gepa-ai-gepa/) — Agent Eval
-- [jeinlee1991/chinese-llm-benchmark](https://eval.kymatalabs.com/p/jeinlee1991-chinese-llm-benchmark/) — Agent Eval
+- [harbor-framework/harbor](https://eval.kymatalabs.com/p/harbor-framework-harbor/) — Agent Eval
+- [traceloop/openllmetry](https://eval.kymatalabs.com/p/traceloop-openllmetry/) — Observability
+- [Minglink/dsh-jailbreak-workflow](https://eval.kymatalabs.com/p/minglink-dsh-jailbreak-workflow/) — Red Teaming & Safety
+- [open-compass/opencompass](https://eval.kymatalabs.com/p/open-compass-opencompass/) — Red Teaming & Safety
+- [katanemo/plano](https://eval.kymatalabs.com/p/katanemo-plano/) — Observability
 - [Q00/ouroboros](https://eval.kymatalabs.com/p/q00-ouroboros/) — Agent Eval
+- [jeinlee1991/chinese-llm-benchmark](https://eval.kymatalabs.com/p/jeinlee1991-chinese-llm-benchmark/) — Agent Eval
 - [Helicone/helicone](https://eval.kymatalabs.com/p/helicone-helicone/) — Observability
 - [Giskard-AI/giskard-oss](https://eval.kymatalabs.com/p/giskard-ai-giskard-oss/) — Red Teaming & Safety
 - [Kiln-AI/Kiln](https://eval.kymatalabs.com/p/kiln-ai-kiln/) — RAG Eval
@@ -51,6 +52,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [alchaincyf/darwin-skill](https://eval.kymatalabs.com/p/alchaincyf-darwin-skill/) — Agent Eval
 - [Andyyyy64/whichllm](https://eval.kymatalabs.com/p/andyyyy64-whichllm/) — Benchmarks
 - [SolaceProducts/solace-agent-mesh](https://eval.kymatalabs.com/p/solaceproducts-solace-agent-mesh/) — Observability
+- [latitude-dev/latitude-llm](https://eval.kymatalabs.com/p/latitude-dev-latitude-llm/) — Observability
 - [NVIDIA/SkillEvaluator](https://eval.kymatalabs.com/p/nvidia-skillevaluator/) — Agent Eval
 - [pydantic/logfire](https://eval.kymatalabs.com/p/pydantic-logfire/) — Observability
 - [EvolvingLMMs-Lab/lmms-eval](https://eval.kymatalabs.com/p/evolvinglmms-lab-lmms-eval/) — Benchmarks
@@ -59,9 +61,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [GoogleCloudPlatform/agent-starter-pack](https://eval.kymatalabs.com/p/googlecloudplatform-agent-starter-pack/) — Observability
 - [coze-dev/coze-loop](https://eval.kymatalabs.com/p/coze-dev-coze-loop/) — Observability
 - [Goochbeater/Spiritual-Spell-Red-Teaming](https://eval.kymatalabs.com/p/goochbeater-spiritual-spell-red-teaming/) — Red Teaming & Safety
-- [latitude-dev/latitude-llm](https://eval.kymatalabs.com/p/latitude-dev-latitude-llm/) — Observability
 - [NVIDIA-NeMo/Switchyard](https://eval.kymatalabs.com/p/nvidia-nemo-switchyard/) — Benchmarks
-- [modelscope/evalscope](https://eval.kymatalabs.com/p/modelscope-evalscope/) — RAG Eval
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope

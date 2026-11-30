@@ -610,6 +610,75 @@
         }
       ],
       "evidence_sha256": "e91105d16c9fd9fbd5a670779ac0dc982f08073c1e41d81d56924f528ae0d00d"
+    },
+    {
+      "slug": "barca0412-introduction-to-quantitative-finance",
+      "entity": "Barca0412/Introduction-to-Quantitative-Finance",
+      "canonical_url": "https://eval.kymatalabs.com/p/barca0412-introduction-to-quantitative-finance/",
+      "repository": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+      "summary": "The saved 2026-11-29 catalog classified Barca0412/Introduction-to-Quantitative-Finance under Agent Eval; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Eval work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-29T17:12:25.902002+00:00",
+      "reviewed_on": "2026-11-30",
+      "last_successful_source_commit": "28f2d997601a39c8e0c170b99db7ce3534a8affd",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "bb0568b15345e3ca7649b1c08c3084b00469252b2b025a52046eda438591ef23",
+          "blob_sha": "a62f0a6c6276765cede20476a590d4ca987a999b"
+        }
+      ],
+      "evidence_sha256": "bb0568b15345e3ca7649b1c08c3084b00469252b2b025a52046eda438591ef23"
+    },
+    {
+      "slug": "datadog-llm-observability",
+      "entity": "DataDog/llm-observability",
+      "canonical_url": "https://eval.kymatalabs.com/p/datadog-llm-observability/",
+      "repository": "https://github.com/DataDog/llm-observability",
+      "summary": "Publisher description of DataDog/llm-observability: Learn by example how to instrument Datadog's LLM Observability product. The saved 2026-11-29 catalog classified it under Observability.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Observability work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-29T17:12:25.902002+00:00",
+      "reviewed_on": "2026-11-30",
+      "last_successful_source_commit": "28f2d997601a39c8e0c170b99db7ce3534a8affd",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/DataDog/llm-observability/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "3ff87e9eb49a6b90f5f4fb06642dbf9a7d8b74c405f976eb408c4ae1125bee7c",
+          "blob_sha": "275683bba49508af9663af581279960439e8a62c"
+        }
+      ],
+      "evidence_sha256": "3ff87e9eb49a6b90f5f4fb06642dbf9a7d8b74c405f976eb408c4ae1125bee7c"
+    },
+    {
+      "slug": "overmind-core-overmind",
+      "entity": "overmind-core/overmind",
+      "canonical_url": "https://eval.kymatalabs.com/p/overmind-core-overmind/",
+      "repository": "https://github.com/overmind-core/overmind",
+      "summary": "Publisher description of overmind-core/overmind: The platform for continuously improving AI agents. The saved 2026-11-29 catalog classified it under Observability.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Observability work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-29T17:12:25.902002+00:00",
+      "reviewed_on": "2026-11-30",
+      "last_successful_source_commit": "28f2d997601a39c8e0c170b99db7ce3534a8affd",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/overmind-core/overmind/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "8227dd8b7787487a45ba118a6a8c0e968dad28f91c6c7753dc5bc2a3f86bfbc9",
+          "blob_sha": "01e967b9134d0f7dd7c76ae92a63c1321279fee2"
+        }
+      ],
+      "evidence_sha256": "8227dd8b7787487a45ba118a6a8c0e968dad28f91c6c7753dc5bc2a3f86bfbc9"
     }
   ],
   "retirements": [],
