@@ -679,6 +679,29 @@
         }
       ],
       "evidence_sha256": "8227dd8b7787487a45ba118a6a8c0e968dad28f91c6c7753dc5bc2a3f86bfbc9"
+    },
+    {
+      "slug": "human-centric-machine-learning-prediction-powered-ranking",
+      "entity": "Human-Centric-Machine-Learning/prediction-powered-ranking",
+      "canonical_url": "https://eval.kymatalabs.com/p/human-centric-machine-learning-prediction-powered-ranking/",
+      "repository": "https://github.com/Human-Centric-Machine-Learning/prediction-powered-ranking",
+      "summary": "Publisher description of Human-Centric-Machine-Learning/prediction-powered-ranking: Code for \"Prediction-Powered Ranking of Large Language Models\", NeurIPS 2024. The saved 2026-11-30 catalog classified it under Coding Eval.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Coding Eval work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T21:41:37.482446+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "2bcf8ad2949c8cb35d7772dc15b9efdf37cfcea9",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Human-Centric-Machine-Learning/prediction-powered-ranking/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "5a7cb065c404a32bf35d4fab18cc76a0f0f37ea27b3f7f0df4efe9f9a3517571",
+          "blob_sha": "9a7b1ce04d462dd1d5cab33a8a95ed22423dce0d"
+        }
+      ],
+      "evidence_sha256": "5a7cb065c404a32bf35d4fab18cc76a0f0f37ea27b3f7f0df4efe9f9a3517571"
     }
   ],
   "retirements": [],
