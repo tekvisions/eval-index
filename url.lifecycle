@@ -702,6 +702,29 @@
         }
       ],
       "evidence_sha256": "5a7cb065c404a32bf35d4fab18cc76a0f0f37ea27b3f7f0df4efe9f9a3517571"
+    },
+    {
+      "slug": "amazon-science-auto-rag-eval",
+      "entity": "amazon-science/auto-rag-eval",
+      "canonical_url": "https://eval.kymatalabs.com/p/amazon-science-auto-rag-eval/",
+      "repository": "https://github.com/amazon-science/auto-rag-eval",
+      "summary": "Publisher description of amazon-science/auto-rag-eval: Code repo for the ICML 2024 paper \"Automated Evaluation of Retrieval-Augmented Language Models with Task-Specific Exam Generation\". The saved 2026-12-05 catalog classified it under RAG Eval.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for RAG Eval work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-05T17:31:50.158573+00:00",
+      "reviewed_on": "2026-12-06",
+      "last_successful_source_commit": "2e0401cd11b26063e34b3e00c4f50477a16bafaa",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-06 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/amazon-science/auto-rag-eval/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "1164712c37369ae3824913a9daedf6ef8a03f2cb5a910f2db19c6be7dd1e2a30",
+          "blob_sha": "c3bb3857a7947272f9dc0949347bc27e9aca8c6b"
+        }
+      ],
+      "evidence_sha256": "1164712c37369ae3824913a9daedf6ef8a03f2cb5a910f2db19c6be7dd1e2a30"
     }
   ],
   "retirements": [],
