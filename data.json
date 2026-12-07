@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-06T17:29:11.410709+00:00",
- "count": 283,
+ "generated_at": "2026-12-07T22:09:44.337351+00:00",
+ "count": 284,
  "categories": [
   {
    "name": "Observability",
-   "count": 62
+   "count": 63
   },
   {
    "name": "Red Teaming & Safety",
-   "count": 61
+   "count": 60
   },
   {
    "name": "Agent Eval",
@@ -20,7 +20,7 @@
   },
   {
    "name": "Benchmarks",
-   "count": 36
+   "count": 37
   },
   {
    "name": "Eval Frameworks",
@@ -43,12 +43,12 @@
    "url": "https://github.com/ifixai-ai/iFixAi",
    "owner": "ifixai-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/279006089?v=4",
-   "stars": 47554,
-   "forks": 1835,
-   "open_issues": 15,
+   "stars": 47539,
+   "forks": 1836,
+   "open_issues": 11,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-01T07:22:01Z",
+   "pushed_at": "2026-12-07T21:47:33Z",
    "created_at": "2026-04-27T13:02:34Z",
    "description": "Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds.",
    "topics": [
@@ -74,7 +74,7 @@
     "risk-management"
    ],
    "category": "Red Teaming & Safety",
-   "momentum": 86,
+   "momentum": 87,
    "rank": 1
   },
   {
@@ -84,12 +84,12 @@
    "url": "https://github.com/Tencent/WeKnora",
    "owner": "Tencent",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
-   "stars": 38964,
-   "forks": 5523,
-   "open_issues": 1398,
+   "stars": 39058,
+   "forks": 5539,
+   "open_issues": 1448,
    "language": "Go",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-05T12:08:24Z",
+   "pushed_at": "2026-12-07T09:15:46Z",
    "created_at": "2025-07-22T08:01:23Z",
    "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
    "topics": [
@@ -125,12 +125,12 @@
    "url": "https://github.com/langfuse/langfuse",
    "owner": "langfuse",
    "owner_avatar": "https://avatars.githubusercontent.com/u/134601687?v=4",
-   "stars": 38281,
-   "forks": 4397,
-   "open_issues": 1283,
+   "stars": 38328,
+   "forks": 4411,
+   "open_issues": 1293,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-06T16:15:42Z",
+   "pushed_at": "2026-12-07T21:59:26Z",
    "created_at": "2023-05-18T17:47:09Z",
    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
    "topics": [
@@ -166,12 +166,12 @@
    "url": "https://github.com/mlflow/mlflow",
    "owner": "mlflow",
    "owner_avatar": "https://avatars.githubusercontent.com/u/39938107?v=4",
-   "stars": 29102,
-   "forks": 6712,
-   "open_issues": 2301,
+   "stars": 29130,
+   "forks": 6722,
+   "open_issues": 2311,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T14:32:40Z",
+   "pushed_at": "2026-12-07T21:45:07Z",
    "created_at": "2018-06-05T16:05:58Z",
    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
    "topics": [
@@ -207,12 +207,12 @@
    "url": "https://github.com/promptfoo/promptfoo",
    "owner": "promptfoo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/137907881?v=4",
-   "stars": 28063,
-   "forks": 2942,
-   "open_issues": 1199,
+   "stars": 28119,
+   "forks": 2952,
+   "open_issues": 1302,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-06T12:26:21Z",
+   "pushed_at": "2026-12-07T22:04:58Z",
    "created_at": "2023-04-28T15:48:49Z",
    "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
    "topics": [
@@ -246,12 +246,12 @@
    "url": "https://github.com/comet-ml/opik",
    "owner": "comet-ml",
    "owner_avatar": "https://avatars.githubusercontent.com/u/31487821?v=4",
-   "stars": 23574,
-   "forks": 2009,
-   "open_issues": 214,
+   "stars": 23578,
+   "forks": 2013,
+   "open_issues": 236,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-05T11:41:24Z",
+   "pushed_at": "2026-12-07T21:57:07Z",
    "created_at": "2023-05-10T12:57:13Z",
    "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
    "topics": [
@@ -278,12 +278,12 @@
    "url": "https://github.com/openobserve/openobserve",
    "owner": "openobserve",
    "owner_avatar": "https://avatars.githubusercontent.com/u/95867656?v=4",
-   "stars": 23310,
-   "forks": 1226,
-   "open_issues": 323,
+   "stars": 23321,
+   "forks": 1225,
+   "open_issues": 298,
    "language": "TypeScript",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-06T17:21:23Z",
+   "pushed_at": "2026-12-07T21:58:33Z",
    "created_at": "2023-02-02T03:29:51Z",
    "description": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
    "topics": [
@@ -319,9 +319,9 @@
    "url": "https://github.com/confident-ai/deepeval",
    "owner": "confident-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/130858411?v=4",
-   "stars": 19920,
-   "forks": 2349,
-   "open_issues": 947,
+   "stars": 19953,
+   "forks": 2361,
+   "open_issues": 987,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-04T21:34:49Z",
@@ -340,18 +340,57 @@
    "rank": 8
   },
   {
+   "name": "dsh-jailbreak-workflow",
+   "full_name": "Minglink/dsh-jailbreak-workflow",
+   "slug": "minglink-dsh-jailbreak-workflow",
+   "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
+   "owner": "Minglink",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/108618469?v=4",
+   "stars": 2326,
+   "forks": 719,
+   "open_issues": 5,
+   "language": "TypeScript",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-07T17:36:52Z",
+   "created_at": "2026-11-01T04:50:41Z",
+   "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
+   "topics": [
+    "ai-agents",
+    "ai-safety",
+    "arxiv-research",
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-workflow-lite",
+    "llm-evaluation",
+    "llm-security",
+    "mcp-security",
+    "open-source",
+    "openorigin",
+    "prompt-engineering",
+    "react-flow",
+    "red-teaming",
+    "soft-orchestration",
+    "typescript",
+    "visual-workflow"
+   ],
+   "category": "Red Teaming & Safety",
+   "momentum": 81,
+   "rank": 9
+  },
+  {
    "name": "phoenix",
    "full_name": "Arize-ai/phoenix",
    "slug": "arize-ai-phoenix",
    "url": "https://github.com/Arize-ai/phoenix",
    "owner": "Arize-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/59858760?v=4",
-   "stars": 12561,
-   "forks": 1364,
-   "open_issues": 1277,
+   "stars": 12574,
+   "forks": 1372,
+   "open_issues": 1269,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-06T12:09:01Z",
+   "pushed_at": "2026-12-07T22:03:11Z",
    "created_at": "2022-11-09T23:44:35Z",
    "description": "AI Observability & Evaluation",
    "topics": [
@@ -374,7 +413,7 @@
    ],
    "category": "Observability",
    "momentum": 80,
-   "rank": 9
+   "rank": 10
   },
   {
    "name": "bisheng",
@@ -383,12 +422,12 @@
    "url": "https://github.com/dataelement/bisheng",
    "owner": "dataelement",
    "owner_avatar": "https://avatars.githubusercontent.com/u/103249391?v=4",
-   "stars": 12541,
-   "forks": 2079,
+   "stars": 12550,
+   "forks": 2082,
    "open_issues": 53,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T13:51:44Z",
+   "pushed_at": "2026-12-07T19:39:30Z",
    "created_at": "2023-08-28T10:00:24Z",
    "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
    "topics": [
@@ -414,7 +453,7 @@
    ],
    "category": "Observability",
    "momentum": 80,
-   "rank": 10
+   "rank": 11
   },
   {
    "name": "garak",
@@ -423,12 +462,12 @@
    "url": "https://github.com/NVIDIA/garak",
    "owner": "NVIDIA",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
-   "stars": 10330,
-   "forks": 1576,
-   "open_issues": 650,
+   "stars": 10345,
+   "forks": 1582,
+   "open_issues": 660,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T16:21:13Z",
+   "pushed_at": "2026-12-07T21:20:41Z",
    "created_at": "2023-05-10T18:52:16Z",
    "description": "the LLM vulnerability scanner",
    "topics": [
@@ -440,100 +479,7 @@
    ],
    "category": "Eval Frameworks",
    "momentum": 79,
-   "rank": 11
-  },
-  {
-   "name": "awesome-prompts",
-   "full_name": "ai-boost/awesome-prompts",
-   "slug": "ai-boost-awesome-prompts",
-   "url": "https://github.com/ai-boost/awesome-prompts",
-   "owner": "ai-boost",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/70333750?v=4",
-   "stars": 9400,
-   "forks": 917,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "GPL-3.0",
-   "pushed_at": "2026-12-06T08:33:17Z",
-   "created_at": "2024-01-19T15:15:10Z",
-   "description": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.",
-   "topics": [
-    "agents",
-    "awesome",
-    "awesome-list",
-    "chatgpt",
-    "context-engineering",
-    "llm",
-    "papers",
-    "prompt",
-    "prompt-engineering"
-   ],
-   "category": "Red Teaming & Safety",
-   "momentum": 79,
    "rank": 12
-  },
-  {
-   "name": "dsh-jailbreak-workflow",
-   "full_name": "Minglink/dsh-jailbreak-workflow",
-   "slug": "minglink-dsh-jailbreak-workflow",
-   "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
-   "owner": "Minglink",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/108618469?v=4",
-   "stars": 1657,
-   "forks": 513,
-   "open_issues": 5,
-   "language": "TypeScript",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-12-06T16:54:04Z",
-   "created_at": "2026-11-01T04:50:41Z",
-   "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-   "topics": [
-    "ai-agents",
-    "ai-safety",
-    "arxiv-research",
-    "deepseek",
-    "deepseek-harness",
-    "dsh-plugin",
-    "dsh-workflow-lite",
-    "llm-evaluation",
-    "llm-security",
-    "mcp-security",
-    "open-source",
-    "openorigin",
-    "prompt-engineering",
-    "react-flow",
-    "red-teaming",
-    "soft-orchestration",
-    "typescript",
-    "visual-workflow"
-   ],
-   "category": "Red Teaming & Safety",
-   "momentum": 79,
-   "rank": 13
-  },
-  {
-   "name": "ragas",
-   "full_name": "vibrantlabsai/ragas",
-   "slug": "vibrantlabsai-ragas",
-   "url": "https://github.com/vibrantlabsai/ragas",
-   "owner": "vibrantlabsai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/122604797?v=4",
-   "stars": 16551,
-   "forks": 1898,
-   "open_issues": 632,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-14T03:06:20Z",
-   "created_at": "2023-05-08T17:48:04Z",
-   "description": "Supercharge Your LLM Application Evaluations 🚀",
-   "topics": [
-    "evaluation",
-    "llm",
-    "llmops"
-   ],
-   "category": "Eval Frameworks",
-   "momentum": 78,
-   "rank": 14
   },
   {
    "name": "oumi",
@@ -543,11 +489,11 @@
    "owner": "oumi-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/167452922?v=4",
    "stars": 9440,
-   "forks": 805,
-   "open_issues": 27,
+   "forks": 804,
+   "open_issues": 28,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-05T08:39:06Z",
+   "pushed_at": "2026-12-07T21:56:53Z",
    "created_at": "2024-05-07T17:45:15Z",
    "description": "Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/VLM!",
    "topics": [
@@ -573,8 +519,125 @@
     "vlm"
    ],
    "category": "Agent Eval",
+   "momentum": 79,
+   "rank": 13
+  },
+  {
+   "name": "awesome-prompts",
+   "full_name": "ai-boost/awesome-prompts",
+   "slug": "ai-boost-awesome-prompts",
+   "url": "https://github.com/ai-boost/awesome-prompts",
+   "owner": "ai-boost",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/70333750?v=4",
+   "stars": 9406,
+   "forks": 919,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "GPL-3.0",
+   "pushed_at": "2026-12-07T08:32:01Z",
+   "created_at": "2024-01-19T15:15:10Z",
+   "description": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.",
+   "topics": [
+    "agents",
+    "awesome",
+    "awesome-list",
+    "chatgpt",
+    "context-engineering",
+    "llm",
+    "papers",
+    "prompt",
+    "prompt-engineering"
+   ],
+   "category": "Red Teaming & Safety",
+   "momentum": 79,
+   "rank": 14
+  },
+  {
+   "name": "harbor",
+   "full_name": "harbor-framework/harbor",
+   "slug": "harbor-framework-harbor",
+   "url": "https://github.com/harbor-framework/harbor",
+   "owner": "harbor-framework",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/256467836?v=4",
+   "stars": 7820,
+   "forks": 2388,
+   "open_issues": 1053,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T22:08:12Z",
+   "created_at": "2025-08-04T23:28:26Z",
+   "description": "Framework for evaluating and improving agents",
+   "topics": [
+    "evals",
+    "rl-environments",
+    "terminal-bench"
+   ],
+   "category": "Agent Eval",
    "momentum": 78,
    "rank": 15
+  },
+  {
+   "name": "openllmetry",
+   "full_name": "traceloop/openllmetry",
+   "slug": "traceloop-openllmetry",
+   "url": "https://github.com/traceloop/openllmetry",
+   "owner": "traceloop",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/125419530?v=4",
+   "stars": 7567,
+   "forks": 1213,
+   "open_issues": 897,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T21:27:11Z",
+   "created_at": "2023-09-02T14:42:59Z",
+   "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
+   "topics": [
+    "artifical-intelligence",
+    "datascience",
+    "generative-ai",
+    "good-first-issue",
+    "good-first-issues",
+    "help-wanted",
+    "llm",
+    "llmops",
+    "metrics",
+    "ml",
+    "model-monitoring",
+    "monitoring",
+    "observability",
+    "open-source",
+    "open-telemetry",
+    "opentelemetry",
+    "opentelemetry-python",
+    "python"
+   ],
+   "category": "Observability",
+   "momentum": 78,
+   "rank": 16
+  },
+  {
+   "name": "ragas",
+   "full_name": "vibrantlabsai/ragas",
+   "slug": "vibrantlabsai-ragas",
+   "url": "https://github.com/vibrantlabsai/ragas",
+   "owner": "vibrantlabsai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/122604797?v=4",
+   "stars": 16565,
+   "forks": 1898,
+   "open_issues": 633,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-14T03:06:20Z",
+   "created_at": "2023-05-08T17:48:04Z",
+   "description": "Supercharge Your LLM Application Evaluations 🚀",
+   "topics": [
+    "evaluation",
+    "llm",
+    "llmops"
+   ],
+   "category": "Eval Frameworks",
+   "momentum": 77,
+   "rank": 17
   },
   {
    "name": "AI-Infra-Guard",
@@ -583,9 +646,9 @@
    "url": "https://github.com/Tencent/AI-Infra-Guard",
    "owner": "Tencent",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
-   "stars": 7896,
-   "forks": 840,
-   "open_issues": 39,
+   "stars": 7900,
+   "forks": 847,
+   "open_issues": 56,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-03T04:04:39Z",
@@ -615,31 +678,170 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 77,
-   "rank": 16
+   "rank": 18
   },
   {
-   "name": "harbor",
-   "full_name": "harbor-framework/harbor",
-   "slug": "harbor-framework-harbor",
-   "url": "https://github.com/harbor-framework/harbor",
-   "owner": "harbor-framework",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/256467836?v=4",
-   "stars": 7786,
-   "forks": 2384,
-   "open_issues": 1046,
+   "name": "opencompass",
+   "full_name": "open-compass/opencompass",
+   "slug": "open-compass-opencompass",
+   "url": "https://github.com/open-compass/opencompass",
+   "owner": "open-compass",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/143521324?v=4",
+   "stars": 7680,
+   "forks": 941,
+   "open_issues": 370,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-05T01:05:08Z",
-   "created_at": "2025-08-04T23:28:26Z",
-   "description": "Framework for evaluating and improving agents",
+   "pushed_at": "2026-12-03T07:09:19Z",
+   "created_at": "2023-06-15T12:42:58Z",
+   "description": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.",
    "topics": [
-    "evals",
-    "rl-environments",
-    "terminal-bench"
+    "benchmark",
+    "evaluation",
+    "large-language-model",
+    "llm",
+    "llm-eval"
+   ],
+   "category": "Red Teaming & Safety",
+   "momentum": 77,
+   "rank": 19
+  },
+  {
+   "name": "darwin-skill",
+   "full_name": "alchaincyf/darwin-skill",
+   "slug": "alchaincyf-darwin-skill",
+   "url": "https://github.com/alchaincyf/darwin-skill",
+   "owner": "alchaincyf",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
+   "stars": 7211,
+   "forks": 738,
+   "open_issues": 0,
+   "language": "HTML",
+   "license": "MIT",
+   "pushed_at": "2026-12-05T08:59:30Z",
+   "created_at": "2026-04-13T08:57:49Z",
+   "description": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "autoresearch",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "evaluation",
+    "huashu-skills",
+    "llm",
+    "openclaw",
+    "prompt-optimization",
+    "self-improving",
+    "skills"
    ],
    "category": "Agent Eval",
    "momentum": 77,
-   "rank": 17
+   "rank": 20
+  },
+  {
+   "name": "whichllm",
+   "full_name": "Andyyyy64/whichllm",
+   "slug": "andyyyy64-whichllm",
+   "url": "https://github.com/Andyyyy64/whichllm",
+   "owner": "Andyyyy64",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/105579829?v=4",
+   "stars": 6908,
+   "forks": 384,
+   "open_issues": 8,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-07T08:16:41Z",
+   "created_at": "2026-03-04T13:16:00Z",
+   "description": "Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly.",
+   "topics": [
+    "localllm"
+   ],
+   "category": "Benchmarks",
+   "momentum": 77,
+   "rank": 21
+  },
+  {
+   "name": "ouroboros",
+   "full_name": "Q00/ouroboros",
+   "slug": "q00-ouroboros",
+   "url": "https://github.com/Q00/ouroboros",
+   "owner": "Q00",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/31264094?v=4",
+   "stars": 6417,
+   "forks": 629,
+   "open_issues": 122,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-07T14:54:15Z",
+   "created_at": "2026-01-14T01:14:04Z",
+   "description": "Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot, Kiro and more.",
+   "topics": [
+    "agent-os",
+    "agentic-ai",
+    "ai-agent",
+    "ai-coding-agent",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agent",
+    "deepseek",
+    "developer-tools",
+    "dsh",
+    "dsh-plugin",
+    "llm-evaluation",
+    "llm-orchestration",
+    "loop-engineering",
+    "mcp",
+    "opencode",
+    "skill",
+    "skills"
+   ],
+   "category": "Agent Eval",
+   "momentum": 77,
+   "rank": 22
+  },
+  {
+   "name": "helicone",
+   "full_name": "Helicone/helicone",
+   "slug": "helicone-helicone",
+   "url": "https://github.com/Helicone/helicone",
+   "owner": "Helicone",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/114524975?v=4",
+   "stars": 6308,
+   "forks": 718,
+   "open_issues": 205,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T15:33:32Z",
+   "created_at": "2023-01-31T22:34:44Z",
+   "description": "🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓",
+   "topics": [
+    "agent-monitoring",
+    "analytics",
+    "evaluation",
+    "gpt",
+    "langchain",
+    "large-language-models",
+    "llama-index",
+    "llm",
+    "llm-cost",
+    "llm-evaluation",
+    "llm-observability",
+    "llmops",
+    "monitoring",
+    "open-source",
+    "openai",
+    "playground",
+    "prompt-engineering",
+    "prompt-management",
+    "ycombinator"
+   ],
+   "category": "Observability",
+   "momentum": 77,
+   "rank": 23
   },
   {
    "name": "gepa",
@@ -648,7 +850,7 @@
    "url": "https://github.com/gepa-ai/gepa",
    "owner": "gepa-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/224673167?v=4",
-   "stars": 7717,
+   "stars": 7729,
    "forks": 649,
    "open_issues": 194,
    "language": "Jupyter Notebook",
@@ -677,108 +879,8 @@
     "prompt-optimization"
    ],
    "category": "Agent Eval",
-   "momentum": 77,
-   "rank": 18
-  },
-  {
-   "name": "opencompass",
-   "full_name": "open-compass/opencompass",
-   "slug": "open-compass-opencompass",
-   "url": "https://github.com/open-compass/opencompass",
-   "owner": "open-compass",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/143521324?v=4",
-   "stars": 7676,
-   "forks": 939,
-   "open_issues": 366,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-03T07:09:19Z",
-   "created_at": "2023-06-15T12:42:58Z",
-   "description": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.",
-   "topics": [
-    "benchmark",
-    "evaluation",
-    "large-language-model",
-    "llm",
-    "llm-eval"
-   ],
-   "category": "Red Teaming & Safety",
-   "momentum": 77,
-   "rank": 19
-  },
-  {
-   "name": "openllmetry",
-   "full_name": "traceloop/openllmetry",
-   "slug": "traceloop-openllmetry",
-   "url": "https://github.com/traceloop/openllmetry",
-   "owner": "traceloop",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/125419530?v=4",
-   "stars": 7568,
-   "forks": 1212,
-   "open_issues": 899,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-02T13:16:25Z",
-   "created_at": "2023-09-02T14:42:59Z",
-   "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
-   "topics": [
-    "artifical-intelligence",
-    "datascience",
-    "generative-ai",
-    "good-first-issue",
-    "good-first-issues",
-    "help-wanted",
-    "llm",
-    "llmops",
-    "metrics",
-    "ml",
-    "model-monitoring",
-    "monitoring",
-    "observability",
-    "open-source",
-    "open-telemetry",
-    "opentelemetry",
-    "opentelemetry-python",
-    "python"
-   ],
-   "category": "Observability",
-   "momentum": 77,
-   "rank": 20
-  },
-  {
-   "name": "darwin-skill",
-   "full_name": "alchaincyf/darwin-skill",
-   "slug": "alchaincyf-darwin-skill",
-   "url": "https://github.com/alchaincyf/darwin-skill",
-   "owner": "alchaincyf",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
-   "stars": 7169,
-   "forks": 736,
-   "open_issues": 0,
-   "language": "HTML",
-   "license": "MIT",
-   "pushed_at": "2026-12-05T08:59:30Z",
-   "created_at": "2026-04-13T08:57:49Z",
-   "description": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert.",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "autoresearch",
-    "claude-code",
-    "claude-code-skills",
-    "claude-skills",
-    "codex",
-    "evaluation",
-    "huashu-skills",
-    "llm",
-    "openclaw",
-    "prompt-optimization",
-    "self-improving",
-    "skills"
-   ],
-   "category": "Agent Eval",
-   "momentum": 77,
-   "rank": 21
+   "momentum": 76,
+   "rank": 24
   },
   {
    "name": "plano",
@@ -787,7 +889,7 @@
    "url": "https://github.com/katanemo/plano",
    "owner": "katanemo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/112724757?v=4",
-   "stars": 7133,
+   "stars": 7138,
    "forks": 507,
    "open_issues": 163,
    "language": "Rust",
@@ -816,47 +918,7 @@
    ],
    "category": "Observability",
    "momentum": 76,
-   "rank": 22
-  },
-  {
-   "name": "ouroboros",
-   "full_name": "Q00/ouroboros",
-   "slug": "q00-ouroboros",
-   "url": "https://github.com/Q00/ouroboros",
-   "owner": "Q00",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/31264094?v=4",
-   "stars": 6410,
-   "forks": 630,
-   "open_issues": 123,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-02T19:25:36Z",
-   "created_at": "2026-01-14T01:14:04Z",
-   "description": "Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot, Kiro and more.",
-   "topics": [
-    "agent-os",
-    "agentic-ai",
-    "ai-agent",
-    "ai-coding-agent",
-    "claude-code",
-    "cli",
-    "codex",
-    "coding-agent",
-    "deepseek",
-    "developer-tools",
-    "dsh",
-    "dsh-plugin",
-    "llm-evaluation",
-    "llm-orchestration",
-    "loop-engineering",
-    "mcp",
-    "opencode",
-    "skill",
-    "skills"
-   ],
-   "category": "Agent Eval",
-   "momentum": 76,
-   "rank": 23
+   "rank": 25
   },
   {
    "name": "giskard-oss",
@@ -865,12 +927,12 @@
    "url": "https://github.com/Giskard-AI/giskard-oss",
    "owner": "Giskard-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/71782571?v=4",
-   "stars": 5992,
+   "stars": 5994,
    "forks": 591,
-   "open_issues": 108,
+   "open_issues": 113,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T02:26:51Z",
+   "pushed_at": "2026-12-07T19:45:57Z",
    "created_at": "2022-03-06T21:45:37Z",
    "description": "🐢 Open-Source Evaluation & Testing library for LLM Agents",
    "topics": [
@@ -894,7 +956,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 76,
-   "rank": 24
+   "rank": 26
   },
   {
    "name": "Kiln",
@@ -903,12 +965,12 @@
    "url": "https://github.com/Kiln-AI/Kiln",
    "owner": "Kiln-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/178670964?v=4",
-   "stars": 5326,
+   "stars": 5329,
    "forks": 407,
-   "open_issues": 52,
+   "open_issues": 53,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-05T06:14:48Z",
+   "pushed_at": "2026-12-07T20:41:01Z",
    "created_at": "2024-07-23T23:10:13Z",
    "description": "Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more.",
    "topics": [
@@ -935,7 +997,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 76,
-   "rank": 25
+   "rank": 27
   },
   {
    "name": "langwatch",
@@ -944,12 +1006,12 @@
    "url": "https://github.com/langwatch/langwatch",
    "owner": "langwatch",
    "owner_avatar": "https://avatars.githubusercontent.com/u/146763322?v=4",
-   "stars": 5068,
-   "forks": 445,
+   "stars": 5072,
+   "forks": 446,
    "open_issues": 508,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T17:11:24Z",
+   "pushed_at": "2026-12-07T22:04:33Z",
    "created_at": "2023-09-09T11:33:18Z",
    "description": "Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company.",
    "topics": [
@@ -972,7 +1034,7 @@
    ],
    "category": "Observability",
    "momentum": 76,
-   "rank": 26
+   "rank": 28
   },
   {
    "name": "chinese-llm-benchmark",
@@ -981,7 +1043,7 @@
    "url": "https://github.com/jeinlee1991/chinese-llm-benchmark",
    "owner": "jeinlee1991",
    "owner_avatar": "https://avatars.githubusercontent.com/u/46815718?v=4",
-   "stars": 6539,
+   "stars": 6540,
    "forks": 261,
    "open_issues": 18,
    "language": "",
@@ -997,47 +1059,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 75,
-   "rank": 27
-  },
-  {
-   "name": "helicone",
-   "full_name": "Helicone/helicone",
-   "slug": "helicone-helicone",
-   "url": "https://github.com/Helicone/helicone",
-   "owner": "Helicone",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/114524975?v=4",
-   "stars": 6304,
-   "forks": 717,
-   "open_issues": 206,
-   "language": "TypeScript",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-26T03:35:40Z",
-   "created_at": "2023-01-31T22:34:44Z",
-   "description": "🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓",
-   "topics": [
-    "agent-monitoring",
-    "analytics",
-    "evaluation",
-    "gpt",
-    "langchain",
-    "large-language-models",
-    "llama-index",
-    "llm",
-    "llm-cost",
-    "llm-evaluation",
-    "llm-observability",
-    "llmops",
-    "monitoring",
-    "open-source",
-    "openai",
-    "playground",
-    "prompt-engineering",
-    "prompt-management",
-    "ycombinator"
-   ],
-   "category": "Observability",
-   "momentum": 75,
-   "rank": 28
+   "rank": 29
   },
   {
    "name": "Spiritual-Spell-Red-Teaming",
@@ -1046,9 +1068,9 @@
    "url": "https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming",
    "owner": "Goochbeater",
    "owner_avatar": "https://avatars.githubusercontent.com/u/174131698?v=4",
-   "stars": 5475,
-   "forks": 956,
-   "open_issues": 1,
+   "stars": 5492,
+   "forks": 959,
+   "open_issues": 2,
    "language": "",
    "license": "AGPL-3.0",
    "pushed_at": "2026-12-03T16:12:18Z",
@@ -1057,7 +1079,7 @@
    "topics": [],
    "category": "Red Teaming & Safety",
    "momentum": 75,
-   "rank": 29
+   "rank": 30
   },
   {
    "name": "solace-agent-mesh",
@@ -1067,7 +1089,7 @@
    "owner": "SolaceProducts",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32577848?v=4",
    "stars": 4924,
-   "forks": 273,
+   "forks": 274,
    "open_issues": 1,
    "language": "Go",
    "license": "NOASSERTION",
@@ -1094,7 +1116,7 @@
    ],
    "category": "Observability",
    "momentum": 75,
-   "rank": 30
+   "rank": 31
   },
   {
    "name": "SkillEvaluator",
@@ -1103,12 +1125,12 @@
    "url": "https://github.com/NVIDIA/SkillEvaluator",
    "owner": "NVIDIA",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
-   "stars": 4843,
-   "forks": 504,
-   "open_issues": 41,
+   "stars": 4858,
+   "forks": 491,
+   "open_issues": 58,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T17:09:42Z",
+   "pushed_at": "2026-12-07T20:19:36Z",
    "created_at": "2026-06-24T02:32:26Z",
    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
    "topics": [
@@ -1135,7 +1157,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 75,
-   "rank": 31
+   "rank": 32
   },
   {
    "name": "latitude-llm",
@@ -1144,12 +1166,12 @@
    "url": "https://github.com/latitude-dev/latitude-llm",
    "owner": "latitude-dev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/98949449?v=4",
-   "stars": 4768,
-   "forks": 405,
-   "open_issues": 30,
+   "stars": 4767,
+   "forks": 407,
+   "open_issues": 32,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-04T10:49:08Z",
+   "pushed_at": "2026-12-07T07:12:20Z",
    "created_at": "2024-06-28T11:16:02Z",
    "description": "Open-source observability for AI agents. Find where your agents fail, dispatch your coding agent to fix it, and verify the fix against real traces.",
    "topics": [
@@ -1164,7 +1186,7 @@
    ],
    "category": "Observability",
    "momentum": 75,
-   "rank": 32
+   "rank": 33
   },
   {
    "name": "logfire",
@@ -1173,12 +1195,12 @@
    "url": "https://github.com/pydantic/logfire",
    "owner": "pydantic",
    "owner_avatar": "https://avatars.githubusercontent.com/u/110818415?v=4",
-   "stars": 4579,
-   "forks": 398,
-   "open_issues": 249,
+   "stars": 4582,
+   "forks": 400,
+   "open_issues": 248,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-05T18:53:18Z",
+   "pushed_at": "2026-12-07T16:59:39Z",
    "created_at": "2024-04-23T11:50:23Z",
    "description": "AI observability platform for production LLM and agent systems.",
    "topics": [
@@ -1201,7 +1223,166 @@
    ],
    "category": "Observability",
    "momentum": 75,
-   "rank": 33
+   "rank": 34
+  },
+  {
+   "name": "lmms-eval",
+   "full_name": "EvolvingLMMs-Lab/lmms-eval",
+   "slug": "evolvinglmms-lab-lmms-eval",
+   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
+   "owner": "EvolvingLMMs-Lab",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/154951679?v=4",
+   "stars": 4524,
+   "forks": 725,
+   "open_issues": 51,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-07T14:07:29Z",
+   "created_at": "2024-03-07T12:09:25Z",
+   "description": "One-for-All Multimodal Evaluation Toolkit Across Text, Image, Video, and Audio Tasks",
+   "topics": [
+    "agi",
+    "audio-evaluation",
+    "benchmark",
+    "evaluation",
+    "large-language-models",
+    "llm-evaluation",
+    "multimodal",
+    "multimodal-evaluation",
+    "video-understanding",
+    "vision-language-model",
+    "vlm"
+   ],
+   "category": "Benchmarks",
+   "momentum": 75,
+   "rank": 35
+  },
+  {
+   "name": "VLMEvalKit",
+   "full_name": "open-compass/VLMEvalKit",
+   "slug": "open-compass-vlmevalkit",
+   "url": "https://github.com/open-compass/VLMEvalKit",
+   "owner": "open-compass",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/143521324?v=4",
+   "stars": 4514,
+   "forks": 814,
+   "open_issues": 358,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-03T07:38:05Z",
+   "created_at": "2023-12-01T08:18:11Z",
+   "description": "Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks",
+   "topics": [
+    "chatgpt",
+    "claude",
+    "clip",
+    "computer-vision",
+    "evaluation",
+    "gemini",
+    "gpt",
+    "gpt-4v",
+    "gpt4",
+    "large-language-models",
+    "llava",
+    "llm",
+    "multi-modal",
+    "openai",
+    "openai-api",
+    "pytorch",
+    "qwen",
+    "vit",
+    "vqa"
+   ],
+   "category": "Benchmarks",
+   "momentum": 74,
+   "rank": 36
+  },
+  {
+   "name": "Switchyard",
+   "full_name": "NVIDIA-NeMo/Switchyard",
+   "slug": "nvidia-nemo-switchyard",
+   "url": "https://github.com/NVIDIA-NeMo/Switchyard",
+   "owner": "NVIDIA-NeMo",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/213689629?v=4",
+   "stars": 3851,
+   "forks": 402,
+   "open_issues": 130,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T22:06:39Z",
+   "created_at": "2026-05-19T19:06:33Z",
+   "description": "Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.",
+   "topics": [],
+   "category": "Benchmarks",
+   "momentum": 74,
+   "rank": 37
+  },
+  {
+   "name": "evalscope",
+   "full_name": "modelscope/evalscope",
+   "slug": "modelscope-evalscope",
+   "url": "https://github.com/modelscope/evalscope",
+   "owner": "modelscope",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/109945100?v=4",
+   "stars": 3784,
+   "forks": 627,
+   "open_issues": 74,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T12:45:03Z",
+   "created_at": "2023-12-07T06:10:49Z",
+   "description": "A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking.",
+   "topics": [
+    "evaluation",
+    "llm",
+    "performance",
+    "rag",
+    "vlm"
+   ],
+   "category": "RAG Eval",
+   "momentum": 74,
+   "rank": 38
+  },
+  {
+   "name": "lmnr",
+   "full_name": "lmnr-ai/lmnr",
+   "slug": "lmnr-ai-lmnr",
+   "url": "https://github.com/lmnr-ai/lmnr",
+   "owner": "lmnr-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/161496104?v=4",
+   "stars": 3560,
+   "forks": 271,
+   "open_issues": 215,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T19:10:44Z",
+   "created_at": "2024-08-29T03:45:28Z",
+   "description": "Laminar - open-source observability platform purpose-built for AI agents. YC S24.",
+   "topics": [
+    "agent-observability",
+    "agents",
+    "ai",
+    "ai-observability",
+    "aiops",
+    "analytics",
+    "developer-tools",
+    "evals",
+    "evaluation",
+    "llm-evaluation",
+    "llm-observability",
+    "llmops",
+    "monitoring",
+    "observability",
+    "open-source",
+    "rust",
+    "rust-lang",
+    "self-hosted",
+    "ts",
+    "typescript"
+   ],
+   "category": "Observability",
+   "momentum": 74,
+   "rank": 39
   },
   {
    "name": "gpt-with-taste",
@@ -1210,7 +1391,7 @@
    "url": "https://github.com/NB-Corp/gpt-with-taste",
    "owner": "NB-Corp",
    "owner_avatar": "https://avatars.githubusercontent.com/u/320855961?v=4",
-   "stars": 1115,
+   "stars": 1125,
    "forks": 59,
    "open_issues": 0,
    "language": "JavaScript",
@@ -1241,223 +1422,8 @@
     "system-prompt"
    ],
    "category": "Agent Eval",
-   "momentum": 75,
-   "rank": 34
-  },
-  {
-   "name": "whichllm",
-   "full_name": "Andyyyy64/whichllm",
-   "slug": "andyyyy64-whichllm",
-   "url": "https://github.com/Andyyyy64/whichllm",
-   "owner": "Andyyyy64",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/105579829?v=4",
-   "stars": 6905,
-   "forks": 386,
-   "open_issues": 11,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-19T13:47:29Z",
-   "created_at": "2026-03-04T13:16:00Z",
-   "description": "Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly.",
-   "topics": [
-    "localllm"
-   ],
-   "category": "Benchmarks",
-   "momentum": 74,
-   "rank": 35
-  },
-  {
-   "name": "lmms-eval",
-   "full_name": "EvolvingLMMs-Lab/lmms-eval",
-   "slug": "evolvinglmms-lab-lmms-eval",
-   "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
-   "owner": "EvolvingLMMs-Lab",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/154951679?v=4",
-   "stars": 4522,
-   "forks": 721,
-   "open_issues": 41,
-   "language": "Python",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-12-01T15:09:13Z",
-   "created_at": "2024-03-07T12:09:25Z",
-   "description": "One-for-All Multimodal Evaluation Toolkit Across Text, Image, Video, and Audio Tasks",
-   "topics": [
-    "agi",
-    "audio-evaluation",
-    "benchmark",
-    "evaluation",
-    "large-language-models",
-    "llm-evaluation",
-    "multimodal",
-    "multimodal-evaluation",
-    "video-understanding",
-    "vision-language-model",
-    "vlm"
-   ],
-   "category": "Benchmarks",
-   "momentum": 74,
-   "rank": 36
-  },
-  {
-   "name": "VLMEvalKit",
-   "full_name": "open-compass/VLMEvalKit",
-   "slug": "open-compass-vlmevalkit",
-   "url": "https://github.com/open-compass/VLMEvalKit",
-   "owner": "open-compass",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/143521324?v=4",
-   "stars": 4514,
-   "forks": 812,
-   "open_issues": 356,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-03T07:38:05Z",
-   "created_at": "2023-12-01T08:18:11Z",
-   "description": "Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks",
-   "topics": [
-    "chatgpt",
-    "claude",
-    "clip",
-    "computer-vision",
-    "evaluation",
-    "gemini",
-    "gpt",
-    "gpt-4v",
-    "gpt4",
-    "large-language-models",
-    "llava",
-    "llm",
-    "multi-modal",
-    "openai",
-    "openai-api",
-    "pytorch",
-    "qwen",
-    "vit",
-    "vqa"
-   ],
-   "category": "Benchmarks",
-   "momentum": 74,
-   "rank": 37
-  },
-  {
-   "name": "Switchyard",
-   "full_name": "NVIDIA-NeMo/Switchyard",
-   "slug": "nvidia-nemo-switchyard",
-   "url": "https://github.com/NVIDIA-NeMo/Switchyard",
-   "owner": "NVIDIA-NeMo",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/213689629?v=4",
-   "stars": 3842,
-   "forks": 402,
-   "open_issues": 132,
-   "language": "Rust",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-05T00:09:43Z",
-   "created_at": "2026-05-19T19:06:33Z",
-   "description": "Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.",
-   "topics": [],
-   "category": "Benchmarks",
-   "momentum": 74,
-   "rank": 38
-  },
-  {
-   "name": "evalscope",
-   "full_name": "modelscope/evalscope",
-   "slug": "modelscope-evalscope",
-   "url": "https://github.com/modelscope/evalscope",
-   "owner": "modelscope",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/109945100?v=4",
-   "stars": 3776,
-   "forks": 625,
-   "open_issues": 71,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T09:16:57Z",
-   "created_at": "2023-12-07T06:10:49Z",
-   "description": "A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking.",
-   "topics": [
-    "evaluation",
-    "llm",
-    "performance",
-    "rag",
-    "vlm"
-   ],
-   "category": "RAG Eval",
-   "momentum": 74,
-   "rank": 39
-  },
-  {
-   "name": "trulens",
-   "full_name": "truera/trulens",
-   "slug": "truera-trulens",
-   "url": "https://github.com/truera/trulens",
-   "owner": "truera",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/51224128?v=4",
-   "stars": 3717,
-   "forks": 426,
-   "open_issues": 189,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-04T15:44:35Z",
-   "created_at": "2020-11-02T21:56:45Z",
-   "description": "Evaluation and Tracking for LLM Experiments and AI Agents",
-   "topics": [
-    "agent-evaluation",
-    "agentops",
-    "ai-agents",
-    "ai-monitoring",
-    "ai-observability",
-    "evals",
-    "explainable-ml",
-    "llm-eval",
-    "llm-evaluation",
-    "llmops",
-    "llms",
-    "machine-learning",
-    "neural-networks"
-   ],
-   "category": "Observability",
    "momentum": 74,
    "rank": 40
-  },
-  {
-   "name": "lmnr",
-   "full_name": "lmnr-ai/lmnr",
-   "slug": "lmnr-ai-lmnr",
-   "url": "https://github.com/lmnr-ai/lmnr",
-   "owner": "lmnr-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/161496104?v=4",
-   "stars": 3556,
-   "forks": 271,
-   "open_issues": 213,
-   "language": "TypeScript",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T00:52:46Z",
-   "created_at": "2024-08-29T03:45:28Z",
-   "description": "Laminar - open-source observability platform purpose-built for AI agents. YC S24.",
-   "topics": [
-    "agent-observability",
-    "agents",
-    "ai",
-    "ai-observability",
-    "aiops",
-    "analytics",
-    "developer-tools",
-    "evals",
-    "evaluation",
-    "llm-evaluation",
-    "llm-observability",
-    "llmops",
-    "monitoring",
-    "observability",
-    "open-source",
-    "rust",
-    "rust-lang",
-    "self-hosted",
-    "ts",
-    "typescript"
-   ],
-   "category": "Observability",
-   "momentum": 74,
-   "rank": 41
   },
   {
    "name": "agent-starter-pack",
@@ -1467,7 +1433,7 @@
    "owner": "GoogleCloudPlatform",
    "owner_avatar": "https://avatars.githubusercontent.com/u/2810941?v=4",
    "stars": 6593,
-   "forks": 1500,
+   "forks": 1501,
    "open_issues": 50,
    "language": "",
    "license": "Apache-2.0",
@@ -1486,7 +1452,7 @@
    ],
    "category": "Observability",
    "momentum": 73,
-   "rank": 42
+   "rank": 41
   },
   {
    "name": "coze-loop",
@@ -1495,9 +1461,9 @@
    "url": "https://github.com/coze-dev/coze-loop",
    "owner": "coze-dev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/157483752?v=4",
-   "stars": 5809,
-   "forks": 806,
-   "open_issues": 103,
+   "stars": 5813,
+   "forks": 808,
+   "open_issues": 104,
    "language": "Go",
    "license": "Apache-2.0",
    "pushed_at": "2026-11-17T07:00:17Z",
@@ -1524,6 +1490,40 @@
    ],
    "category": "Observability",
    "momentum": 73,
+   "rank": 42
+  },
+  {
+   "name": "trulens",
+   "full_name": "truera/trulens",
+   "slug": "truera-trulens",
+   "url": "https://github.com/truera/trulens",
+   "owner": "truera",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/51224128?v=4",
+   "stars": 3717,
+   "forks": 427,
+   "open_issues": 200,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-04T15:44:35Z",
+   "created_at": "2020-11-02T21:56:45Z",
+   "description": "Evaluation and Tracking for LLM Experiments and AI Agents",
+   "topics": [
+    "agent-evaluation",
+    "agentops",
+    "ai-agents",
+    "ai-monitoring",
+    "ai-observability",
+    "evals",
+    "explainable-ml",
+    "llm-eval",
+    "llm-evaluation",
+    "llmops",
+    "llms",
+    "machine-learning",
+    "neural-networks"
+   ],
+   "category": "Observability",
+   "momentum": 73,
    "rank": 43
   },
   {
@@ -1534,11 +1534,11 @@
    "owner": "openlit",
    "owner_avatar": "https://avatars.githubusercontent.com/u/149867240?v=4",
    "stars": 3140,
-   "forks": 502,
-   "open_issues": 192,
+   "forks": 505,
+   "open_issues": 232,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T01:51:20Z",
+   "pushed_at": "2026-12-07T10:37:22Z",
    "created_at": "2024-01-23T17:40:59Z",
    "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
    "topics": [
@@ -1568,30 +1568,39 @@
    "rank": 44
   },
   {
-   "name": "all-agentic-architectures",
-   "full_name": "FareedKhan-dev/all-agentic-architectures",
-   "slug": "fareedkhan-dev-all-agentic-architectures",
-   "url": "https://github.com/FareedKhan-dev/all-agentic-architectures",
-   "owner": "FareedKhan-dev",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/63067900?v=4",
-   "stars": 4784,
-   "forks": 801,
+   "name": "free-coding-models",
+   "full_name": "vava-nessa/free-coding-models",
+   "slug": "vava-nessa-free-coding-models",
+   "url": "https://github.com/vava-nessa/free-coding-models",
+   "owner": "vava-nessa",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/5466264?v=4",
+   "stars": 2976,
+   "forks": 304,
    "open_issues": 0,
-   "language": "Jupyter Notebook",
-   "license": "MIT",
-   "pushed_at": "2026-11-16T07:19:04Z",
-   "created_at": "2025-09-24T11:47:58Z",
-   "description": "35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAgent, ...) — a Python library and runnable textbook with multi-provider LLM support and a 17-task benchmark leaderboard.",
+   "language": "HTML",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-07T18:06:23Z",
+   "created_at": "2026-02-20T23:12:50Z",
+   "description": "Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time",
    "topics": [
-    "agentic-ai",
-    "ai-agents",
-    "langchain",
-    "langgraph",
-    "langsmith",
-    "llm"
+    "ai",
+    "deepseek",
+    "free",
+    "free-ai",
+    "freeai",
+    "gpt",
+    "gptoss",
+    "kimi",
+    "nim",
+    "nvidia",
+    "nvidia-nim",
+    "nvidia-nim-api",
+    "nvidia-nims",
+    "openclaw",
+    "opencode"
    ],
-   "category": "Agent Eval",
-   "momentum": 72,
+   "category": "Coding Eval",
+   "momentum": 73,
    "rank": 45
   },
   {
@@ -1601,7 +1610,7 @@
    "url": "https://github.com/llm-as-a-verifier/llm-as-a-verifier",
    "owner": "llm-as-a-verifier",
    "owner_avatar": "https://avatars.githubusercontent.com/u/272442170?v=4",
-   "stars": 3375,
+   "stars": 3374,
    "forks": 290,
    "open_issues": 27,
    "language": "Python",
@@ -1642,54 +1651,18 @@
    "rank": 47
   },
   {
-   "name": "free-coding-models",
-   "full_name": "vava-nessa/free-coding-models",
-   "slug": "vava-nessa-free-coding-models",
-   "url": "https://github.com/vava-nessa/free-coding-models",
-   "owner": "vava-nessa",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/5466264?v=4",
-   "stars": 2971,
-   "forks": 304,
-   "open_issues": 0,
-   "language": "HTML",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-11-30T04:31:32Z",
-   "created_at": "2026-02-20T23:12:50Z",
-   "description": "Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time",
-   "topics": [
-    "ai",
-    "deepseek",
-    "free",
-    "free-ai",
-    "freeai",
-    "gpt",
-    "gptoss",
-    "kimi",
-    "nim",
-    "nvidia",
-    "nvidia-nim",
-    "nvidia-nim-api",
-    "nvidia-nims",
-    "openclaw",
-    "opencode"
-   ],
-   "category": "Coding Eval",
-   "momentum": 72,
-   "rank": 48
-  },
-  {
    "name": "AssetOpsBench",
    "full_name": "IBM/AssetOpsBench",
    "slug": "ibm-assetopsbench",
    "url": "https://github.com/IBM/AssetOpsBench",
    "owner": "IBM",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1459110?v=4",
-   "stars": 2574,
-   "forks": 384,
-   "open_issues": 131,
+   "stars": 2577,
+   "forks": 386,
+   "open_issues": 135,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T22:54:52Z",
+   "pushed_at": "2026-12-07T11:31:16Z",
    "created_at": "2025-05-01T20:48:50Z",
    "description": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprints (MetaAgent, AgentHive) over MCP.",
    "topics": [
@@ -1704,7 +1677,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 72,
-   "rank": 49
+   "rank": 48
   },
   {
    "name": "future-agi",
@@ -1713,12 +1686,12 @@
    "url": "https://github.com/future-agi/future-agi",
    "owner": "future-agi",
    "owner_avatar": "https://avatars.githubusercontent.com/u/147392366?v=4",
-   "stars": 2317,
-   "forks": 738,
-   "open_issues": 1724,
+   "stars": 2321,
+   "forks": 745,
+   "open_issues": 2112,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T17:21:04Z",
+   "pushed_at": "2026-12-07T22:02:42Z",
    "created_at": "2026-04-23T14:11:31Z",
    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
    "topics": [
@@ -1745,7 +1718,7 @@
    ],
    "category": "Observability",
    "momentum": 72,
-   "rank": 50
+   "rank": 49
   },
   {
    "name": "Tracely-ai",
@@ -1754,7 +1727,7 @@
    "url": "https://github.com/jwuthri-cloud/Tracely-ai",
    "owner": "jwuthri-cloud",
    "owner_avatar": "https://avatars.githubusercontent.com/u/341043007?v=4",
-   "stars": 844,
+   "stars": 843,
    "forks": 77,
    "open_issues": 35,
    "language": "Python",
@@ -1781,6 +1754,33 @@
    ],
    "category": "Observability",
    "momentum": 72,
+   "rank": 50
+  },
+  {
+   "name": "all-agentic-architectures",
+   "full_name": "FareedKhan-dev/all-agentic-architectures",
+   "slug": "fareedkhan-dev-all-agentic-architectures",
+   "url": "https://github.com/FareedKhan-dev/all-agentic-architectures",
+   "owner": "FareedKhan-dev",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/63067900?v=4",
+   "stars": 4785,
+   "forks": 802,
+   "open_issues": 0,
+   "language": "Jupyter Notebook",
+   "license": "MIT",
+   "pushed_at": "2026-11-16T07:19:04Z",
+   "created_at": "2025-09-24T11:47:58Z",
+   "description": "35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAgent, ...) — a Python library and runnable textbook with multi-provider LLM support and a 17-task benchmark leaderboard.",
+   "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "langchain",
+    "langgraph",
+    "langsmith",
+    "llm"
+   ],
+   "category": "Agent Eval",
+   "momentum": 71,
    "rank": 51
   },
   {
@@ -1790,8 +1790,8 @@
    "url": "https://github.com/confident-ai/deepteam",
    "owner": "confident-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/130858411?v=4",
-   "stars": 3138,
-   "forks": 516,
+   "stars": 3139,
+   "forks": 519,
    "open_issues": 80,
    "language": "Python",
    "license": "Apache-2.0",
@@ -1810,18 +1810,53 @@
    "rank": 52
   },
   {
+   "name": "agentic_security",
+   "full_name": "msoedov/agentic_security",
+   "slug": "msoedov-agentic-security",
+   "url": "https://github.com/msoedov/agentic_security",
+   "owner": "msoedov",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/1958116?v=4",
+   "stars": 2065,
+   "forks": 336,
+   "open_issues": 37,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T18:45:45Z",
+   "created_at": "2024-04-11T17:18:54Z",
+   "description": "Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪",
+   "topics": [
+    "agent-framework",
+    "agent-security",
+    "ai-red-team",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "llm-fuzzer",
+    "llm-fuzzer-aggregator",
+    "llm-fuzzing",
+    "llm-guardrails",
+    "llm-jailbreaks",
+    "llm-scanner",
+    "llm-security",
+    "llm-vulnerabilities",
+    "prompt-testing"
+   ],
+   "category": "Red Teaming & Safety",
+   "momentum": 71,
+   "rank": 53
+  },
+  {
    "name": "trpc-agent-go",
    "full_name": "trpc-group/trpc-agent-go",
    "slug": "trpc-group-trpc-agent-go",
    "url": "https://github.com/trpc-group/trpc-agent-go",
    "owner": "trpc-group",
    "owner_avatar": "https://avatars.githubusercontent.com/u/140800716?v=4",
-   "stars": 1953,
-   "forks": 346,
-   "open_issues": 229,
+   "stars": 1955,
+   "forks": 347,
+   "open_issues": 232,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T08:53:02Z",
+   "pushed_at": "2026-12-07T12:37:11Z",
    "created_at": "2025-05-14T13:51:35Z",
    "description": "A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.",
    "topics": [
@@ -1846,7 +1881,61 @@
    ],
    "category": "Observability",
    "momentum": 71,
-   "rank": 53
+   "rank": 54
+  },
+  {
+   "name": "skillsbench",
+   "full_name": "benchflow-ai/skillsbench",
+   "slug": "benchflow-ai-skillsbench",
+   "url": "https://github.com/benchflow-ai/skillsbench",
+   "owner": "benchflow-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/190338344?v=4",
+   "stars": 1955,
+   "forks": 388,
+   "open_issues": 157,
+   "language": "PDDL",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T06:09:47Z",
+   "created_at": "2025-12-29T05:04:57Z",
+   "description": "SkillsBench evaluates how well skills work and how effective agents are at using them.",
+   "topics": [
+    "benchmark",
+    "skillsbench"
+   ],
+   "category": "Agent Eval",
+   "momentum": 71,
+   "rank": 55
+  },
+  {
+   "name": "keystone-bench",
+   "full_name": "xinxuxin/keystone-bench",
+   "slug": "xinxuxin-keystone-bench",
+   "url": "https://github.com/xinxuxin/keystone-bench",
+   "owner": "xinxuxin",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/127476761?v=4",
+   "stars": 1131,
+   "forks": 3,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-06T23:17:47Z",
+   "created_at": "2026-09-07T17:45:56Z",
+   "description": "A clinical decision-evidence benchmark: pull the one fact an answer rests on, and see whether the assistant's action moves with the evidence. Built on HealthBench.",
+   "topics": [
+    "ai-safety",
+    "benchmark",
+    "clinical-decision-support",
+    "dataset",
+    "evaluation",
+    "health",
+    "healthbench",
+    "large-language-models",
+    "llm-evaluation",
+    "medical-ai"
+   ],
+   "category": "Red Teaming & Safety",
+   "momentum": 71,
+   "rank": 56
   },
   {
    "name": "ai-engineering-course",
@@ -1855,12 +1944,12 @@
    "url": "https://github.com/amitshekhariitbhu/ai-engineering-course",
    "owner": "amitshekhariitbhu",
    "owner_avatar": "https://avatars.githubusercontent.com/u/9877145?v=4",
-   "stars": 817,
-   "forks": 168,
+   "stars": 823,
+   "forks": 169,
    "open_issues": 0,
    "language": "Markdown",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T02:41:46Z",
+   "pushed_at": "2026-12-07T03:28:23Z",
    "created_at": "2026-09-23T08:04:42Z",
    "description": "AI Engineering Course - A free and complete AI Engineering Course to learn AI Engineering step by step - from Machine Learning, Neural Networks, and Transformers to LLMs, Fine-Tuning, RAG, AI Agents, LLM Inference, Evaluation, AI Safety, and AI System Design.",
    "topics": [
@@ -1872,7 +1961,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 71,
-   "rank": 54
+   "rank": 57
   },
   {
    "name": "dsh-workflows",
@@ -1881,12 +1970,12 @@
    "url": "https://github.com/Minglink/dsh-workflows",
    "owner": "Minglink",
    "owner_avatar": "https://avatars.githubusercontent.com/u/108618469?v=4",
-   "stars": 329,
-   "forks": 142,
+   "stars": 343,
+   "forks": 151,
    "open_issues": 2,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-06T16:22:11Z",
+   "pushed_at": "2026-12-07T17:36:55Z",
    "created_at": "2026-11-01T05:35:30Z",
    "description": "Ready-to-run .wflite.zip workflows for DeepSeek Harness Codex  Claude 反重力 : arXiv-grounded LLM red-teaming & safety evaluation (v3), prompt refinery (v2), and reverse engineering.",
    "topics": [
@@ -1911,7 +2000,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 71,
-   "rank": 55
+   "rank": 58
   },
   {
    "name": "Noria",
@@ -1920,7 +2009,7 @@
    "url": "https://github.com/AhmadHassan-BTed/Noria",
    "owner": "AhmadHassan-BTed",
    "owner_avatar": "https://avatars.githubusercontent.com/u/123323526?v=4",
-   "stars": 4599,
+   "stars": 4598,
    "forks": 3,
    "open_issues": 0,
    "language": "JavaScript",
@@ -1944,65 +2033,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 70,
-   "rank": 56
-  },
-  {
-   "name": "agentic_security",
-   "full_name": "msoedov/agentic_security",
-   "slug": "msoedov-agentic-security",
-   "url": "https://github.com/msoedov/agentic_security",
-   "owner": "msoedov",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/1958116?v=4",
-   "stars": 2063,
-   "forks": 330,
-   "open_issues": 30,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-02T20:24:03Z",
-   "created_at": "2024-04-11T17:18:54Z",
-   "description": "Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪",
-   "topics": [
-    "agent-framework",
-    "agent-security",
-    "ai-red-team",
-    "llm-evaluation",
-    "llm-evaluation-framework",
-    "llm-fuzzer",
-    "llm-fuzzer-aggregator",
-    "llm-fuzzing",
-    "llm-guardrails",
-    "llm-jailbreaks",
-    "llm-scanner",
-    "llm-security",
-    "llm-vulnerabilities",
-    "prompt-testing"
-   ],
-   "category": "Red Teaming & Safety",
-   "momentum": 70,
-   "rank": 57
-  },
-  {
-   "name": "skillsbench",
-   "full_name": "benchflow-ai/skillsbench",
-   "slug": "benchflow-ai-skillsbench",
-   "url": "https://github.com/benchflow-ai/skillsbench",
-   "owner": "benchflow-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/190338344?v=4",
-   "stars": 1949,
-   "forks": 385,
-   "open_issues": 157,
-   "language": "PDDL",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-05T08:16:42Z",
-   "created_at": "2025-12-29T05:04:57Z",
-   "description": "SkillsBench evaluates how well skills work and how effective agents are at using them.",
-   "topics": [
-    "benchmark",
-    "skillsbench"
-   ],
-   "category": "Agent Eval",
-   "momentum": 70,
-   "rank": 58
+   "rank": 59
   },
   {
    "name": "harvey-labs",
@@ -2011,8 +2042,8 @@
    "url": "https://github.com/harveyai/harvey-labs",
    "owner": "harveyai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/117767849?v=4",
-   "stars": 1725,
-   "forks": 336,
+   "stars": 1733,
+   "forks": 337,
    "open_issues": 79,
    "language": "Python",
    "license": "MIT",
@@ -2022,7 +2053,7 @@
    "topics": [],
    "category": "Agent Eval",
    "momentum": 70,
-   "rank": 59
+   "rank": 60
   },
   {
    "name": "Awesome-LLMs-for-Vulnerability-Detection",
@@ -2031,12 +2062,12 @@
    "url": "https://github.com/huhusmang/Awesome-LLMs-for-Vulnerability-Detection",
    "owner": "huhusmang",
    "owner_avatar": "https://avatars.githubusercontent.com/u/77958410?v=4",
-   "stars": 1692,
-   "forks": 188,
+   "stars": 1691,
+   "forks": 187,
    "open_issues": 10,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-06T04:36:22Z",
+   "pushed_at": "2026-12-07T04:55:06Z",
    "created_at": "2024-09-02T13:49:55Z",
    "description": "The community's most comprehensive, continuously-updated index of research on Large Language Models for software vulnerability detection — papers across function-level, repository-level, agentic, and smart-contract detection, plus datasets, benchmarks, and surveys.",
    "topics": [
@@ -2050,7 +2081,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 70,
-   "rank": 60
+   "rank": 61
   },
   {
    "name": "zilla",
@@ -2061,10 +2092,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/79664355?v=4",
    "stars": 1670,
    "forks": 148,
-   "open_issues": 492,
+   "open_issues": 500,
    "language": "Java",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-06T02:32:24Z",
+   "pushed_at": "2026-12-07T04:43:58Z",
    "created_at": "2021-12-07T22:10:04Z",
    "description": "🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs, and real-time data. Route LLM requests across providers, govern MCP tools, and connect Kafka, MQTT, and HTTP through one high-performance engine with shared security and observability.",
    "topics": [
@@ -2086,7 +2117,34 @@
    ],
    "category": "Observability",
    "momentum": 70,
-   "rank": 61
+   "rank": 62
+  },
+  {
+   "name": "LLM-eval-survey",
+   "full_name": "MLGroupJLU/LLM-eval-survey",
+   "slug": "mlgroupjlu-llm-eval-survey",
+   "url": "https://github.com/MLGroupJLU/LLM-eval-survey",
+   "owner": "MLGroupJLU",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/138345091?v=4",
+   "stars": 1619,
+   "forks": 109,
+   "open_issues": 8,
+   "language": "",
+   "license": "",
+   "pushed_at": "2026-12-07T07:15:09Z",
+   "created_at": "2023-07-02T03:23:20Z",
+   "description": "The official GitHub page for the survey paper \"A Survey on Evaluation of Large Language Models\".",
+   "topics": [
+    "benchmark",
+    "evaluation",
+    "large-language-models",
+    "llm",
+    "llms",
+    "model-assessment"
+   ],
+   "category": "Benchmarks",
+   "momentum": 70,
+   "rank": 63
   },
   {
    "name": "lighteval",
@@ -2095,9 +2153,9 @@
    "url": "https://github.com/huggingface/lighteval",
    "owner": "huggingface",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-   "stars": 2597,
-   "forks": 643,
-   "open_issues": 559,
+   "stars": 2598,
+   "forks": 645,
+   "open_issues": 560,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-11-18T00:35:15Z",
@@ -2111,7 +2169,7 @@
    ],
    "category": "Eval Frameworks",
    "momentum": 69,
-   "rank": 62
+   "rank": 64
   },
   {
    "name": "awesome-ai-agent-papers",
@@ -2120,7 +2178,7 @@
    "url": "https://github.com/VoltAgent/awesome-ai-agent-papers",
    "owner": "VoltAgent",
    "owner_avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
-   "stars": 1932,
+   "stars": 1934,
    "forks": 209,
    "open_issues": 4,
    "language": "",
@@ -2140,118 +2198,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 69,
-   "rank": 63
-  },
-  {
-   "name": "Gym",
-   "full_name": "NVIDIA-NeMo/Gym",
-   "slug": "nvidia-nemo-gym",
-   "url": "https://github.com/NVIDIA-NeMo/Gym",
-   "owner": "NVIDIA-NeMo",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/213689629?v=4",
-   "stars": 1394,
-   "forks": 513,
-   "open_issues": 1950,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T10:37:23Z",
-   "created_at": "2025-08-25T21:37:55Z",
-   "description": "Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model",
-   "topics": [
-    "agent-evaluation",
-    "agents",
-    "ai-agents",
-    "benchmark",
-    "coding-agents",
-    "evaluations",
-    "gym-environment",
-    "llm-evaluation",
-    "llms",
-    "reinforcement-learning-environment",
-    "reinforcementlearning",
-    "rl-environments",
-    "sandbox"
-   ],
-   "category": "Agent Eval",
-   "momentum": 69,
-   "rank": 64
-  },
-  {
-   "name": "LiveBench",
-   "full_name": "LiveBench/LiveBench",
-   "slug": "livebench-livebench",
-   "url": "https://github.com/LiveBench/LiveBench",
-   "owner": "LiveBench",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/169931984?v=4",
-   "stars": 1361,
-   "forks": 134,
-   "open_issues": 14,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T22:50:13Z",
-   "created_at": "2024-06-12T12:13:57Z",
-   "description": "LiveBench: A Challenging, Contamination-Free LLM Benchmark",
-   "topics": [],
-   "category": "Benchmarks",
-   "momentum": 69,
    "rank": 65
-  },
-  {
-   "name": "yao-meta-skill",
-   "full_name": "yaojingang/yao-meta-skill",
-   "slug": "yaojingang-yao-meta-skill",
-   "url": "https://github.com/yaojingang/yao-meta-skill",
-   "owner": "yaojingang",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/266242792?v=4",
-   "stars": 2744,
-   "forks": 258,
-   "open_issues": 3,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-09T13:15:28Z",
-   "created_at": "2026-03-31T11:59:35Z",
-   "description": "YAO = Yielding AI Outcomes. A rigorous engineering, evaluation, governance, and portability system for reusable agent skills.",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "evaluation",
-    "governance",
-    "meta-skill",
-    "portability",
-    "skill-engineering",
-    "workflow-automation"
-   ],
-   "category": "Agent Eval",
-   "momentum": 68,
-   "rank": 66
-  },
-  {
-   "name": "awesome-ai-security-tools",
-   "full_name": "scadastrangelove/awesome-ai-security-tools",
-   "slug": "scadastrangelove-awesome-ai-security-tools",
-   "url": "https://github.com/scadastrangelove/awesome-ai-security-tools",
-   "owner": "scadastrangelove",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/16428031?v=4",
-   "stars": 1798,
-   "forks": 579,
-   "open_issues": 58,
-   "language": "Python",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-11-24T08:24:17Z",
-   "created_at": "2026-05-27T12:52:20Z",
-   "description": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
-   "topics": [
-    "agentic-ai",
-    "agents",
-    "awesome",
-    "awesome-list",
-    "awesome-lists",
-    "llm",
-    "security"
-   ],
-   "category": "Red Teaming & Safety",
-   "momentum": 68,
-   "rank": 67
   },
   {
    "name": "ClawBench",
@@ -2260,12 +2207,12 @@
    "url": "https://github.com/TIGER-AI-Lab/ClawBench",
    "owner": "TIGER-AI-Lab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/144196744?v=4",
-   "stars": 1419,
+   "stars": 1421,
    "forks": 85,
-   "open_issues": 143,
+   "open_issues": 144,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-03T02:03:00Z",
+   "pushed_at": "2026-12-07T10:25:18Z",
    "created_at": "2026-04-10T01:59:17Z",
    "description": "Open-source benchmark for browser AI agents on daily tasks.",
    "topics": [
@@ -2291,8 +2238,42 @@
     "web-agents"
    ],
    "category": "Agent Eval",
-   "momentum": 68,
-   "rank": 68
+   "momentum": 69,
+   "rank": 66
+  },
+  {
+   "name": "Gym",
+   "full_name": "NVIDIA-NeMo/Gym",
+   "slug": "nvidia-nemo-gym",
+   "url": "https://github.com/NVIDIA-NeMo/Gym",
+   "owner": "NVIDIA-NeMo",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/213689629?v=4",
+   "stars": 1399,
+   "forks": 513,
+   "open_issues": 1962,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T22:06:04Z",
+   "created_at": "2025-08-25T21:37:55Z",
+   "description": "Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model",
+   "topics": [
+    "agent-evaluation",
+    "agents",
+    "ai-agents",
+    "benchmark",
+    "coding-agents",
+    "evaluations",
+    "gym-environment",
+    "llm-evaluation",
+    "llms",
+    "reinforcement-learning-environment",
+    "reinforcementlearning",
+    "rl-environments",
+    "sandbox"
+   ],
+   "category": "Agent Eval",
+   "momentum": 69,
+   "rank": 67
   },
   {
    "name": "prompty",
@@ -2306,7 +2287,7 @@
    "open_issues": 25,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-11-30T18:47:39Z",
+   "pushed_at": "2026-12-07T18:45:39Z",
    "created_at": "2024-04-22T16:55:53Z",
    "description": "Prompty makes it easy to create, manage, debug, and evaluate LLM prompts for your AI applications.  Prompty is an asset class and format for LLM prompts designed to enhance observability, understandability, and portability for developers.",
    "topics": [
@@ -2317,8 +2298,56 @@
     "prompty"
    ],
    "category": "Observability",
+   "momentum": 69,
+   "rank": 68
+  },
+  {
+   "name": "awesome-ai-security-tools",
+   "full_name": "scadastrangelove/awesome-ai-security-tools",
+   "slug": "scadastrangelove-awesome-ai-security-tools",
+   "url": "https://github.com/scadastrangelove/awesome-ai-security-tools",
+   "owner": "scadastrangelove",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/16428031?v=4",
+   "stars": 1800,
+   "forks": 588,
+   "open_issues": 70,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-11-24T08:24:17Z",
+   "created_at": "2026-05-27T12:52:20Z",
+   "description": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "awesome",
+    "awesome-list",
+    "awesome-lists",
+    "llm",
+    "security"
+   ],
+   "category": "Red Teaming & Safety",
    "momentum": 68,
    "rank": 69
+  },
+  {
+   "name": "LiveBench",
+   "full_name": "LiveBench/LiveBench",
+   "slug": "livebench-livebench",
+   "url": "https://github.com/LiveBench/LiveBench",
+   "owner": "LiveBench",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/169931984?v=4",
+   "stars": 1361,
+   "forks": 134,
+   "open_issues": 15,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-04T22:50:13Z",
+   "created_at": "2024-06-12T12:13:57Z",
+   "description": "LiveBench: A Challenging, Contamination-Free LLM Benchmark",
+   "topics": [],
+   "category": "Benchmarks",
+   "momentum": 68,
+   "rank": 70
   },
   {
    "name": "nautilus-compass",
@@ -2327,12 +2356,12 @@
    "url": "https://github.com/chunxiaoxx/nautilus-compass",
    "owner": "chunxiaoxx",
    "owner_avatar": "https://avatars.githubusercontent.com/u/253869585?v=4",
-   "stars": 1158,
+   "stars": 1172,
    "forks": 34,
    "open_issues": 36,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-06T15:17:47Z",
+   "pushed_at": "2026-12-07T11:48:50Z",
    "created_at": "2026-04-27T18:20:31Z",
    "description": "Open memory & reliability layer for AI agents + independent judging/verification (NACRE judge, caliber-bench meta-benchmark, preregistered criteria) — by Nautilus Platform",
    "topics": [
@@ -2355,7 +2384,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 68,
-   "rank": 70
+   "rank": 71
   },
   {
    "name": "OpenJudge",
@@ -2364,12 +2393,12 @@
    "url": "https://github.com/agentscope-ai/OpenJudge",
    "owner": "agentscope-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/211762292?v=4",
-   "stars": 1140,
+   "stars": 1143,
    "forks": 113,
-   "open_issues": 20,
+   "open_issues": 23,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T07:39:56Z",
+   "pushed_at": "2026-12-07T06:17:47Z",
    "created_at": "2025-07-08T06:17:01Z",
    "description": "OpenJudge: A Unified Framework for Holistic Evaluation and Quality Rewards",
    "topics": [
@@ -2388,7 +2417,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 68,
-   "rank": 71
+   "rank": 72
   },
   {
    "name": "Cybermes",
@@ -2397,8 +2426,8 @@
    "url": "https://github.com/Zyrexnn/Cybermes",
    "owner": "Zyrexnn",
    "owner_avatar": "https://avatars.githubusercontent.com/u/177414770?v=4",
-   "stars": 1094,
-   "forks": 184,
+   "stars": 1097,
+   "forks": 185,
    "open_issues": 18,
    "language": "Python",
    "license": "Apache-2.0",
@@ -2429,7 +2458,43 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 68,
-   "rank": 72
+   "rank": 73
+  },
+  {
+   "name": "judgeval",
+   "full_name": "JudgmentLabs/judgeval",
+   "slug": "judgmentlabs-judgeval",
+   "url": "https://github.com/JudgmentLabs/judgeval",
+   "owner": "JudgmentLabs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/186249420?v=4",
+   "stars": 1074,
+   "forks": 108,
+   "open_issues": 56,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T18:15:15Z",
+   "created_at": "2024-10-25T04:49:15Z",
+   "description": "The Continuous-Improvement Stack for Agents. Our environment data and evals power agent improvement and monitoring.",
+   "topics": [
+    "agent",
+    "agentic-ai",
+    "agents",
+    "grpo",
+    "langchain",
+    "langgraph",
+    "llama-index",
+    "llm",
+    "llm-evaluation",
+    "llm-observability",
+    "open-source",
+    "openai",
+    "prompt-engineering",
+    "reinforcement-learning",
+    "rl"
+   ],
+   "category": "Observability",
+   "momentum": 68,
+   "rank": 74
   },
   {
    "name": "enterprise-support-agent-v2",
@@ -2438,12 +2503,12 @@
    "url": "https://github.com/KaelLee335/enterprise-support-agent-v2",
    "owner": "KaelLee335",
    "owner_avatar": "https://avatars.githubusercontent.com/u/275657804?v=4",
-   "stars": 145,
+   "stars": 146,
    "forks": 18,
    "open_issues": 0,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-06T13:12:56Z",
+   "pushed_at": "2026-12-07T17:06:58Z",
    "created_at": "2026-11-16T02:40:22Z",
    "description": "Full-stack Python agent for e-commerce after-sales: FastAPI, PostgreSQL + pgvector, LangChain/LangGraph, RAG, human approval, Vue workbench and evaluation.",
    "topics": [
@@ -2465,7 +2530,7 @@
    ],
    "category": "Observability",
    "momentum": 68,
-   "rank": 73
+   "rank": 75
   },
   {
    "name": "AI-Engineer-Headquarters",
@@ -2475,7 +2540,7 @@
    "owner": "hemansnation",
    "owner_avatar": "https://avatars.githubusercontent.com/u/37770869?v=4",
    "stars": 3780,
-   "forks": 701,
+   "forks": 702,
    "open_issues": 17,
    "language": "Jupyter Notebook",
    "license": "",
@@ -2504,43 +2569,64 @@
    ],
    "category": "RAG Eval",
    "momentum": 67,
-   "rank": 74
+   "rank": 76
   },
   {
-   "name": "judgeval",
-   "full_name": "JudgmentLabs/judgeval",
-   "slug": "judgmentlabs-judgeval",
-   "url": "https://github.com/JudgmentLabs/judgeval",
-   "owner": "JudgmentLabs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/186249420?v=4",
-   "stars": 1074,
-   "forks": 108,
-   "open_issues": 58,
+   "name": "yao-meta-skill",
+   "full_name": "yaojingang/yao-meta-skill",
+   "slug": "yaojingang-yao-meta-skill",
+   "url": "https://github.com/yaojingang/yao-meta-skill",
+   "owner": "yaojingang",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/266242792?v=4",
+   "stars": 2743,
+   "forks": 258,
+   "open_issues": 3,
    "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-05T02:52:28Z",
-   "created_at": "2024-10-25T04:49:15Z",
-   "description": "The Continuous-Improvement Stack for Agents. Our environment data and evals power agent improvement and monitoring.",
+   "license": "MIT",
+   "pushed_at": "2026-11-09T13:15:28Z",
+   "created_at": "2026-03-31T11:59:35Z",
+   "description": "YAO = Yielding AI Outcomes. A rigorous engineering, evaluation, governance, and portability system for reusable agent skills.",
    "topics": [
-    "agent",
-    "agentic-ai",
-    "agents",
-    "grpo",
-    "langchain",
-    "langgraph",
-    "llama-index",
-    "llm",
-    "llm-evaluation",
-    "llm-observability",
-    "open-source",
-    "openai",
-    "prompt-engineering",
-    "reinforcement-learning",
-    "rl"
+    "agent-skills",
+    "ai-agents",
+    "evaluation",
+    "governance",
+    "meta-skill",
+    "portability",
+    "skill-engineering",
+    "workflow-automation"
    ],
-   "category": "Observability",
+   "category": "Agent Eval",
    "momentum": 67,
-   "rank": 75
+   "rank": 77
+  },
+  {
+   "name": "audio-ai-hub",
+   "full_name": "BinWang28/audio-ai-hub",
+   "slug": "binwang28-audio-ai-hub",
+   "url": "https://github.com/BinWang28/audio-ai-hub",
+   "owner": "BinWang28",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/25280416?v=4",
+   "stars": 967,
+   "forks": 55,
+   "open_issues": 174,
+   "language": "Python",
+   "license": "",
+   "pushed_at": "2026-12-07T15:42:44Z",
+   "created_at": "2024-06-15T06:26:43Z",
+   "description": "The hub for audio AI research: papers, open models, benchmarks & datasets across audio LLMs, speech recognition, TTS, music & audio generation.",
+   "topics": [
+    "audio-ai",
+    "audio-generation",
+    "audio-llm",
+    "music-generation",
+    "paper-list",
+    "speech-recognition",
+    "tts"
+   ],
+   "category": "Benchmarks",
+   "momentum": 67,
+   "rank": 78
   },
   {
    "name": "evidently",
@@ -2549,9 +2635,9 @@
    "url": "https://github.com/evidentlyai/evidently",
    "owner": "evidentlyai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/75031056?v=4",
-   "stars": 8105,
-   "forks": 995,
-   "open_issues": 388,
+   "stars": 8109,
+   "forks": 996,
+   "open_issues": 387,
    "language": "Jupyter Notebook",
    "license": "Apache-2.0",
    "pushed_at": "2026-09-29T08:32:43Z",
@@ -2575,62 +2661,7 @@
    ],
    "category": "Observability",
    "momentum": 66,
-   "rank": 76
-  },
-  {
-   "name": "LLM-eval-survey",
-   "full_name": "MLGroupJLU/LLM-eval-survey",
-   "slug": "mlgroupjlu-llm-eval-survey",
-   "url": "https://github.com/MLGroupJLU/LLM-eval-survey",
-   "owner": "MLGroupJLU",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/138345091?v=4",
-   "stars": 1619,
-   "forks": 109,
-   "open_issues": 10,
-   "language": "",
-   "license": "",
-   "pushed_at": "2026-11-18T09:53:40Z",
-   "created_at": "2023-07-02T03:23:20Z",
-   "description": "The official GitHub page for the survey paper \"A Survey on Evaluation of Large Language Models\".",
-   "topics": [
-    "benchmark",
-    "evaluation",
-    "large-language-models",
-    "llm",
-    "llms",
-    "model-assessment"
-   ],
-   "category": "Benchmarks",
-   "momentum": 66,
-   "rank": 77
-  },
-  {
-   "name": "audio-ai-hub",
-   "full_name": "BinWang28/audio-ai-hub",
-   "slug": "binwang28-audio-ai-hub",
-   "url": "https://github.com/BinWang28/audio-ai-hub",
-   "owner": "BinWang28",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/25280416?v=4",
-   "stars": 967,
-   "forks": 55,
-   "open_issues": 174,
-   "language": "Python",
-   "license": "",
-   "pushed_at": "2026-11-30T15:44:01Z",
-   "created_at": "2024-06-15T06:26:43Z",
-   "description": "The hub for audio AI research: papers, open models, benchmarks & datasets across audio LLMs, speech recognition, TTS, music & audio generation.",
-   "topics": [
-    "audio-ai",
-    "audio-generation",
-    "audio-llm",
-    "music-generation",
-    "paper-list",
-    "speech-recognition",
-    "tts"
-   ],
-   "category": "Benchmarks",
-   "momentum": 66,
-   "rank": 78
+   "rank": 79
   },
   {
    "name": "factcircuit",
@@ -2662,7 +2693,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 66,
-   "rank": 79
+   "rank": 80
   },
   {
    "name": "PaperOrchestra",
@@ -2671,8 +2702,8 @@
    "url": "https://github.com/Ar9av/PaperOrchestra",
    "owner": "Ar9av",
    "owner_avatar": "https://avatars.githubusercontent.com/u/29639685?v=4",
-   "stars": 825,
-   "forks": 123,
+   "stars": 826,
+   "forks": 124,
    "open_issues": 5,
    "language": "Python",
    "license": "NOASSERTION",
@@ -2702,7 +2733,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 66,
-   "rank": 80
+   "rank": 81
   },
   {
    "name": "agent-skills-eval",
@@ -2713,10 +2744,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/812474?v=4",
    "stars": 824,
    "forks": 45,
-   "open_issues": 10,
+   "open_issues": 9,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-02T15:24:34Z",
+   "pushed_at": "2026-12-07T20:34:58Z",
    "created_at": "2026-05-06T05:10:29Z",
    "description": "A test runner for agentskills.io-style AI agent skills",
    "topics": [
@@ -2734,7 +2765,36 @@
    ],
    "category": "Agent Eval",
    "momentum": 66,
-   "rank": 81
+   "rank": 82
+  },
+  {
+   "name": "inspect-robots",
+   "full_name": "robocurve/inspect-robots",
+   "slug": "robocurve-inspect-robots",
+   "url": "https://github.com/robocurve/inspect-robots",
+   "owner": "robocurve",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/297012305?v=4",
+   "stars": 795,
+   "forks": 116,
+   "open_issues": 107,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-07T01:34:56Z",
+   "created_at": "2026-06-26T06:55:29Z",
+   "description": "Open source evals for physical AI. Run any LLM/VLA on any arm/humanoid against any real/sim benchmark.",
+   "topics": [
+    "benchmark",
+    "embodied-ai",
+    "evaluation",
+    "physical-ai",
+    "rerun",
+    "robotics",
+    "vision-language-action",
+    "vla"
+   ],
+   "category": "Benchmarks",
+   "momentum": 66,
+   "rank": 83
   },
   {
    "name": "Tracely-ai",
@@ -2743,8 +2803,8 @@
    "url": "https://github.com/Jwuthri/Tracely-ai",
    "owner": "Jwuthri",
    "owner_avatar": "https://avatars.githubusercontent.com/u/19627509?v=4",
-   "stars": 1118,
-   "forks": 98,
+   "stars": 1117,
+   "forks": 97,
    "open_issues": 21,
    "language": "Python",
    "license": "MIT",
@@ -2774,7 +2834,7 @@
    ],
    "category": "Observability",
    "momentum": 65,
-   "rank": 82
+   "rank": 84
   },
   {
    "name": "arena-hard-auto",
@@ -2794,7 +2854,84 @@
    "topics": [],
    "category": "Benchmarks",
    "momentum": 65,
-   "rank": 83
+   "rank": 85
+  },
+  {
+   "name": "ParseBench",
+   "full_name": "run-llama/ParseBench",
+   "slug": "run-llama-parsebench",
+   "url": "https://github.com/run-llama/ParseBench",
+   "owner": "run-llama",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/130722866?v=4",
+   "stars": 668,
+   "forks": 154,
+   "open_issues": 62,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T21:27:42Z",
+   "created_at": "2026-04-10T20:46:33Z",
+   "description": "ParseBench - A Document Parsing Benchmark for AI Agents",
+   "topics": [
+    "benchmark",
+    "document-ai",
+    "document-parsing",
+    "evaluation",
+    "llamaindex",
+    "llm",
+    "machine-learning",
+    "ocr",
+    "pdf-parsing",
+    "table-extraction",
+    "vision-language-models"
+   ],
+   "category": "Agent Eval",
+   "momentum": 65,
+   "rank": 86
+  },
+  {
+   "name": "XRAG",
+   "full_name": "DocAILab/XRAG",
+   "slug": "docailab-xrag",
+   "url": "https://github.com/DocAILab/XRAG",
+   "owner": "DocAILab",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/142860808?v=4",
+   "stars": 611,
+   "forks": 18,
+   "open_issues": 1,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T09:53:17Z",
+   "created_at": "2024-09-07T11:31:02Z",
+   "description": "XRAG: eXamining the Core - Benchmarking Foundational Component Modules in Advanced Retrieval-Augmented Generation",
+   "topics": [
+    "evaluation",
+    "llamaindex",
+    "llm",
+    "rag"
+   ],
+   "category": "RAG Eval",
+   "momentum": 65,
+   "rank": 87
+  },
+  {
+   "name": "kie-hvqa-audit",
+   "full_name": "muxinyu111/kie-hvqa-audit",
+   "slug": "muxinyu111-kie-hvqa-audit",
+   "url": "https://github.com/muxinyu111/kie-hvqa-audit",
+   "owner": "muxinyu111",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/164193402?v=4",
+   "stars": 56,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "",
+   "pushed_at": "2026-12-07T04:18:27Z",
+   "created_at": "2026-12-07T02:50:42Z",
+   "description": "Audit & re-evaluation of the KIE-HVQA OCR-hallucination benchmark (NeurIPS 2025): 49 verified label errors, clean-subset protocol, significance-tested prompt/data ladders, and a layout-matched LoRA baseline on Qwen3-VL-2B (single 12G GPU).",
+   "topics": [],
+   "category": "Benchmarks",
+   "momentum": 65,
+   "rank": 88
   },
   {
    "name": "rag-fusion",
@@ -2823,65 +2960,8 @@
     "vector-search"
    ],
    "category": "RAG Eval",
-   "momentum": 65,
-   "rank": 84
-  },
-  {
-   "name": "ParseBench",
-   "full_name": "run-llama/ParseBench",
-   "slug": "run-llama-parsebench",
-   "url": "https://github.com/run-llama/ParseBench",
-   "owner": "run-llama",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/130722866?v=4",
-   "stars": 666,
-   "forks": 152,
-   "open_issues": 61,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T12:46:18Z",
-   "created_at": "2026-04-10T20:46:33Z",
-   "description": "ParseBench - A Document Parsing Benchmark for AI Agents",
-   "topics": [
-    "benchmark",
-    "document-ai",
-    "document-parsing",
-    "evaluation",
-    "llamaindex",
-    "llm",
-    "machine-learning",
-    "ocr",
-    "pdf-parsing",
-    "table-extraction",
-    "vision-language-models"
-   ],
-   "category": "Agent Eval",
-   "momentum": 65,
-   "rank": 85
-  },
-  {
-   "name": "XRAG",
-   "full_name": "DocAILab/XRAG",
-   "slug": "docailab-xrag",
-   "url": "https://github.com/DocAILab/XRAG",
-   "owner": "DocAILab",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/142860808?v=4",
-   "stars": 611,
-   "forks": 18,
-   "open_issues": 1,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T08:55:45Z",
-   "created_at": "2024-09-07T11:31:02Z",
-   "description": "XRAG: eXamining the Core - Benchmarking Foundational Component Modules in Advanced Retrieval-Augmented Generation",
-   "topics": [
-    "evaluation",
-    "llamaindex",
-    "llm",
-    "rag"
-   ],
-   "category": "RAG Eval",
-   "momentum": 65,
-   "rank": 86
+   "momentum": 64,
+   "rank": 89
   },
   {
    "name": "TrustLLM",
@@ -2891,7 +2971,7 @@
    "owner": "HowieHwong",
    "owner_avatar": "https://avatars.githubusercontent.com/u/88385422?v=4",
    "stars": 637,
-   "forks": 69,
+   "forks": 70,
    "open_issues": 9,
    "language": "Python",
    "license": "MIT",
@@ -2921,7 +3001,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 64,
-   "rank": 87
+   "rank": 90
   },
   {
    "name": "redcell",
@@ -2930,8 +3010,8 @@
    "url": "https://github.com/martian56/redcell",
    "owner": "martian56",
    "owner_avatar": "https://avatars.githubusercontent.com/u/150589141?v=4",
-   "stars": 510,
-   "forks": 119,
+   "stars": 511,
+   "forks": 118,
    "open_issues": 59,
    "language": "Python",
    "license": "MIT",
@@ -2962,7 +3042,48 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 64,
-   "rank": 88
+   "rank": 91
+  },
+  {
+   "name": "awesome-MLSecOps",
+   "full_name": "RiccardoBiosas/awesome-MLSecOps",
+   "slug": "riccardobiosas-awesome-mlsecops",
+   "url": "https://github.com/RiccardoBiosas/awesome-MLSecOps",
+   "owner": "RiccardoBiosas",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/65150720?v=4",
+   "stars": 501,
+   "forks": 148,
+   "open_issues": 46,
+   "language": "Astro",
+   "license": "MIT",
+   "pushed_at": "2026-12-07T03:25:54Z",
+   "created_at": "2023-04-01T10:06:32Z",
+   "description": "A curated list of MLSecOps tools and resources for securing machine learning and AI systems - adversarial ML defense, LLM security, AI red teaming, model scanning, supply-chain protection, and MLOps pipeline security.",
+   "topics": [
+    "adversarial-machine-learning",
+    "agentic-security",
+    "ai-agents",
+    "ai-governance",
+    "ai-red-teaming",
+    "ai-security",
+    "data-poisoning",
+    "large-language-model",
+    "llm-security",
+    "machine-learning-security",
+    "mcp-security",
+    "mlops",
+    "mlops-security",
+    "mlsecops",
+    "model-poisoning",
+    "owasp",
+    "prompt-injection",
+    "rag-security",
+    "supply-chain-security",
+    "threat-modeling"
+   ],
+   "category": "Red Teaming & Safety",
+   "momentum": 64,
+   "rank": 92
   },
   {
    "name": "uqlm",
@@ -2997,79 +3118,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 63,
-   "rank": 89
-  },
-  {
-   "name": "keystone-bench",
-   "full_name": "xinxuxin/keystone-bench",
-   "slug": "xinxuxin-keystone-bench",
-   "url": "https://github.com/xinxuxin/keystone-bench",
-   "owner": "xinxuxin",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/127476761?v=4",
-   "stars": 1131,
-   "forks": 3,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-10-19T21:06:11Z",
-   "created_at": "2026-09-07T17:45:56Z",
-   "description": "A clinical decision-evidence benchmark: pull the one fact an answer rests on, and see whether the assistant's action moves with the evidence. Built on HealthBench.",
-   "topics": [
-    "ai-safety",
-    "benchmark",
-    "clinical-decision-support",
-    "dataset",
-    "evaluation",
-    "health",
-    "healthbench",
-    "large-language-models",
-    "llm-evaluation",
-    "medical-ai"
-   ],
-   "category": "Red Teaming & Safety",
-   "momentum": 63,
-   "rank": 90
-  },
-  {
-   "name": "awesome-MLSecOps",
-   "full_name": "RiccardoBiosas/awesome-MLSecOps",
-   "slug": "riccardobiosas-awesome-mlsecops",
-   "url": "https://github.com/RiccardoBiosas/awesome-MLSecOps",
-   "owner": "RiccardoBiosas",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/65150720?v=4",
-   "stars": 500,
-   "forks": 147,
-   "open_issues": 45,
-   "language": "Astro",
-   "license": "MIT",
-   "pushed_at": "2026-11-30T03:26:00Z",
-   "created_at": "2023-04-01T10:06:32Z",
-   "description": "A curated list of MLSecOps tools and resources for securing machine learning and AI systems - adversarial ML defense, LLM security, AI red teaming, model scanning, supply-chain protection, and MLOps pipeline security.",
-   "topics": [
-    "adversarial-machine-learning",
-    "agentic-security",
-    "ai-agents",
-    "ai-governance",
-    "ai-red-teaming",
-    "ai-security",
-    "data-poisoning",
-    "large-language-model",
-    "llm-security",
-    "machine-learning-security",
-    "mcp-security",
-    "mlops",
-    "mlops-security",
-    "mlsecops",
-    "model-poisoning",
-    "owasp",
-    "prompt-injection",
-    "rag-security",
-    "supply-chain-security",
-    "threat-modeling"
-   ],
-   "category": "Red Teaming & Safety",
-   "momentum": 63,
-   "rank": 91
+   "rank": 93
   },
   {
    "name": "benchmark-radar",
@@ -3078,12 +3127,12 @@
    "url": "https://github.com/ktwu01/benchmark-radar",
    "owner": "ktwu01",
    "owner_avatar": "https://avatars.githubusercontent.com/u/140198731?v=4",
-   "stars": 428,
+   "stars": 430,
    "forks": 65,
-   "open_issues": 146,
+   "open_issues": 149,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-06T16:38:01Z",
+   "pushed_at": "2026-12-07T22:06:09Z",
    "created_at": "2026-07-27T05:46:58Z",
    "description": "The largest and latest Living Database and Search Engine for AI Benchmarks and Evaluation. Track 62,500+ AI benchmark, eval, dataset, and data-quality records from 41 public sources, with linked evidence and daily updates. Every benchmark with the paper, code, dataset and scores on record for it.",
    "topics": [
@@ -3109,7 +3158,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 63,
-   "rank": 92
+   "rank": 94
   },
   {
    "name": "ai-portfolio",
@@ -3138,7 +3187,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 63,
-   "rank": 93
+   "rank": 95
   },
   {
    "name": "Agent_Memory_Techniques",
@@ -3147,8 +3196,8 @@
    "url": "https://github.com/NirDiamant/Agent_Memory_Techniques",
    "owner": "NirDiamant",
    "owner_avatar": "https://avatars.githubusercontent.com/u/28316913?v=4",
-   "stars": 1163,
-   "forks": 150,
+   "stars": 1164,
+   "forks": 151,
    "open_issues": 9,
    "language": "Jupyter Notebook",
    "license": "Apache-2.0",
@@ -3179,7 +3228,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 62,
-   "rank": 94
+   "rank": 96
   },
   {
    "name": "awesome-evals",
@@ -3188,9 +3237,9 @@
    "url": "https://github.com/benchflow-ai/awesome-evals",
    "owner": "benchflow-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/190338344?v=4",
-   "stars": 1058,
-   "forks": 169,
-   "open_issues": 103,
+   "stars": 1059,
+   "forks": 170,
+   "open_issues": 104,
    "language": "",
    "license": "NOASSERTION",
    "pushed_at": "2026-11-04T20:28:21Z",
@@ -3209,36 +3258,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 62,
-   "rank": 95
-  },
-  {
-   "name": "inspect-robots",
-   "full_name": "robocurve/inspect-robots",
-   "slug": "robocurve-inspect-robots",
-   "url": "https://github.com/robocurve/inspect-robots",
-   "owner": "robocurve",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/297012305?v=4",
-   "stars": 793,
-   "forks": 116,
-   "open_issues": 106,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-11T23:06:03Z",
-   "created_at": "2026-06-26T06:55:29Z",
-   "description": "Open source evals for physical AI. Run any LLM/VLA on any arm/humanoid against any real/sim benchmark.",
-   "topics": [
-    "benchmark",
-    "embodied-ai",
-    "evaluation",
-    "physical-ai",
-    "rerun",
-    "robotics",
-    "vision-language-action",
-    "vla"
-   ],
-   "category": "Benchmarks",
-   "momentum": 62,
-   "rank": 96
+   "rank": 97
   },
   {
    "name": "Awesome-Offensive-AI-Agentic-Landscape",
@@ -3278,7 +3298,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 62,
-   "rank": 97
+   "rank": 98
   },
   {
    "name": "verifywise",
@@ -3288,11 +3308,11 @@
    "owner": "verifywise-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/262239808?v=4",
    "stars": 383,
-   "forks": 132,
-   "open_issues": 66,
+   "forks": 133,
+   "open_issues": 72,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-05T19:04:30Z",
+   "pushed_at": "2026-12-07T21:55:16Z",
    "created_at": "2024-08-18T23:02:10Z",
    "description": "Complete AI governance and LLM Evals platform with support for EU AI Act, ISO 42001, NIST AI RMF and 20+ more AI frameworks and regulations. Join our Discord channel: https://discord.com/invite/d3k3E4uEpR",
    "topics": [
@@ -3317,7 +3337,7 @@
    ],
    "category": "Eval Frameworks",
    "momentum": 62,
-   "rank": 98
+   "rank": 99
   },
   {
    "name": "memorybench",
@@ -3327,8 +3347,8 @@
    "owner": "supermemoryai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/171979587?v=4",
    "stars": 339,
-   "forks": 86,
-   "open_issues": 52,
+   "forks": 87,
+   "open_issues": 49,
    "language": "TypeScript",
    "license": "MIT",
    "pushed_at": "2026-12-05T08:57:22Z",
@@ -3340,45 +3360,6 @@
     "benchmark-framework"
    ],
    "category": "RAG Eval",
-   "momentum": 62,
-   "rank": 99
-  },
-  {
-   "name": "MMMU",
-   "full_name": "MMMU-Benchmark/MMMU",
-   "slug": "mmmu-benchmark-mmmu",
-   "url": "https://github.com/MMMU-Benchmark/MMMU",
-   "owner": "MMMU-Benchmark",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/151861048?v=4",
-   "stars": 605,
-   "forks": 59,
-   "open_issues": 4,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-13T07:41:47Z",
-   "created_at": "2023-11-23T15:53:31Z",
-   "description": "This repo contains evaluation code for the paper \"MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI\"",
-   "topics": [
-    "computer-vision",
-    "deep-learning",
-    "deep-neural-networks",
-    "evaluation",
-    "foundation-models",
-    "large-language-models",
-    "large-multimodal-models",
-    "llm",
-    "llms",
-    "machine-learning",
-    "multimodal",
-    "multimodal-deep-learning",
-    "multimodal-learning",
-    "multimodality",
-    "natural-language-processing",
-    "question-answering",
-    "stem",
-    "visual-question-answering"
-   ],
-   "category": "Coding Eval",
    "momentum": 61,
    "rank": 100
   },
@@ -3401,6 +3382,70 @@
    "category": "RAG Eval",
    "momentum": 61,
    "rank": 101
+  },
+  {
+   "name": "rag-experiment-accelerator",
+   "full_name": "microsoft/rag-experiment-accelerator",
+   "slug": "microsoft-rag-experiment-accelerator",
+   "url": "https://github.com/microsoft/rag-experiment-accelerator",
+   "owner": "microsoft",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+   "stars": 321,
+   "forks": 114,
+   "open_issues": 157,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-07T00:32:55Z",
+   "created_at": "2023-09-25T16:47:36Z",
+   "description": "The RAG Experiment Accelerator is a versatile tool designed to expedite and facilitate the process of conducting experiments and evaluations using Azure Cognitive Search and RAG pattern.",
+   "topics": [
+    "acs",
+    "azure",
+    "chunking",
+    "dense",
+    "embedding",
+    "evaluation",
+    "experiment",
+    "genai",
+    "indexing",
+    "information-retrieval",
+    "llm",
+    "openai",
+    "rag",
+    "sparse",
+    "vectors"
+   ],
+   "category": "RAG Eval",
+   "momentum": 61,
+   "rank": 102
+  },
+  {
+   "name": "evals",
+   "full_name": "strands-agents/evals",
+   "slug": "strands-agents-evals",
+   "url": "https://github.com/strands-agents/evals",
+   "owner": "strands-agents",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/209155962?v=4",
+   "stars": 276,
+   "forks": 95,
+   "open_issues": 201,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T20:08:24Z",
+   "created_at": "2025-07-31T21:53:35Z",
+   "description": "A comprehensive evaluation framework for AI agents and LLM applications.",
+   "topics": [
+    "agentic",
+    "agentic-ai",
+    "ai",
+    "evaluation",
+    "machine-learning",
+    "python",
+    "strands-agents"
+   ],
+   "category": "Agent Eval",
+   "momentum": 61,
+   "rank": 103
   },
   {
    "name": "uaef",
@@ -3441,7 +3486,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 61,
-   "rank": 102
+   "rank": 104
   },
   {
    "name": "fable-method",
@@ -3471,7 +3516,46 @@
    ],
    "category": "Agent Eval",
    "momentum": 60,
-   "rank": 103
+   "rank": 105
+  },
+  {
+   "name": "MMMU",
+   "full_name": "MMMU-Benchmark/MMMU",
+   "slug": "mmmu-benchmark-mmmu",
+   "url": "https://github.com/MMMU-Benchmark/MMMU",
+   "owner": "MMMU-Benchmark",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/151861048?v=4",
+   "stars": 605,
+   "forks": 59,
+   "open_issues": 4,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-13T07:41:47Z",
+   "created_at": "2023-11-23T15:53:31Z",
+   "description": "This repo contains evaluation code for the paper \"MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI\"",
+   "topics": [
+    "computer-vision",
+    "deep-learning",
+    "deep-neural-networks",
+    "evaluation",
+    "foundation-models",
+    "large-language-models",
+    "large-multimodal-models",
+    "llm",
+    "llms",
+    "machine-learning",
+    "multimodal",
+    "multimodal-deep-learning",
+    "multimodal-learning",
+    "multimodality",
+    "natural-language-processing",
+    "question-answering",
+    "stem",
+    "visual-question-answering"
+   ],
+   "category": "Coding Eval",
+   "momentum": 60,
+   "rank": 106
   },
   {
    "name": "llmio",
@@ -3510,71 +3594,7 @@
    ],
    "category": "Observability",
    "momentum": 60,
-   "rank": 104
-  },
-  {
-   "name": "rag-experiment-accelerator",
-   "full_name": "microsoft/rag-experiment-accelerator",
-   "slug": "microsoft-rag-experiment-accelerator",
-   "url": "https://github.com/microsoft/rag-experiment-accelerator",
-   "owner": "microsoft",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 321,
-   "forks": 114,
-   "open_issues": 157,
-   "language": "Python",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-11-30T00:33:11Z",
-   "created_at": "2023-09-25T16:47:36Z",
-   "description": "The RAG Experiment Accelerator is a versatile tool designed to expedite and facilitate the process of conducting experiments and evaluations using Azure Cognitive Search and RAG pattern.",
-   "topics": [
-    "acs",
-    "azure",
-    "chunking",
-    "dense",
-    "embedding",
-    "evaluation",
-    "experiment",
-    "genai",
-    "indexing",
-    "information-retrieval",
-    "llm",
-    "openai",
-    "rag",
-    "sparse",
-    "vectors"
-   ],
-   "category": "RAG Eval",
-   "momentum": 60,
-   "rank": 105
-  },
-  {
-   "name": "evals",
-   "full_name": "strands-agents/evals",
-   "slug": "strands-agents-evals",
-   "url": "https://github.com/strands-agents/evals",
-   "owner": "strands-agents",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/209155962?v=4",
-   "stars": 274,
-   "forks": 94,
-   "open_issues": 203,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T17:17:08Z",
-   "created_at": "2025-07-31T21:53:35Z",
-   "description": "A comprehensive evaluation framework for AI agents and LLM applications.",
-   "topics": [
-    "agentic",
-    "agentic-ai",
-    "ai",
-    "evaluation",
-    "machine-learning",
-    "python",
-    "strands-agents"
-   ],
-   "category": "Agent Eval",
-   "momentum": 60,
-   "rank": 106
+   "rank": 107
   },
   {
    "name": "langfuse-docs",
@@ -3583,12 +3603,12 @@
    "url": "https://github.com/langfuse/langfuse-docs",
    "owner": "langfuse",
    "owner_avatar": "https://avatars.githubusercontent.com/u/134601687?v=4",
-   "stars": 262,
-   "forks": 369,
-   "open_issues": 322,
+   "stars": 263,
+   "forks": 370,
+   "open_issues": 321,
    "language": "MDX",
    "license": "MIT",
-   "pushed_at": "2026-12-06T16:28:37Z",
+   "pushed_at": "2026-12-07T21:29:03Z",
    "created_at": "2023-05-22T14:48:56Z",
    "description": "🪢 Open source agent evals & observability: Trace, evaluate, and improve LLM applications with one open platform.",
    "topics": [
@@ -3605,7 +3625,7 @@
    ],
    "category": "Observability",
    "momentum": 60,
-   "rank": 107
+   "rank": 108
   },
   {
    "name": "aisix",
@@ -3614,12 +3634,12 @@
    "url": "https://github.com/api7/aisix",
    "owner": "api7",
    "owner_avatar": "https://avatars.githubusercontent.com/u/61078451?v=4",
-   "stars": 250,
+   "stars": 251,
    "forks": 47,
-   "open_issues": 67,
+   "open_issues": 63,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T11:58:17Z",
+   "pushed_at": "2026-12-07T15:01:54Z",
    "created_at": "2026-04-17T03:44:47Z",
    "description": "Open-source AI gateway for LLMs & AI agents, built in Rust. One OpenAI-compatible API for OpenAI, Anthropic, Gemini, Bedrock & more — routing, guardrails, caching, rate limits, observability.",
    "topics": [
@@ -3646,7 +3666,68 @@
    ],
    "category": "Observability",
    "momentum": 60,
-   "rank": 108
+   "rank": 109
+  },
+  {
+   "name": "hub",
+   "full_name": "traceloop/hub",
+   "slug": "traceloop-hub",
+   "url": "https://github.com/traceloop/hub",
+   "owner": "traceloop",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/125419530?v=4",
+   "stars": 236,
+   "forks": 33,
+   "open_issues": 12,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T13:35:43Z",
+   "created_at": "2024-10-24T13:43:43Z",
+   "description": "High-scale LLM gateway, written in Rust. OpenTelemetry-based observability included",
+   "topics": [
+    "artificial-intelligence",
+    "datascience",
+    "generative-ai",
+    "llm",
+    "llmops",
+    "ml",
+    "model-monitoring",
+    "observability",
+    "open-source",
+    "opentelemetry",
+    "rust"
+   ],
+   "category": "Observability",
+   "momentum": 60,
+   "rank": 110
+  },
+  {
+   "name": "opik-mcp",
+   "full_name": "comet-ml/opik-mcp",
+   "slug": "comet-ml-opik-mcp",
+   "url": "https://github.com/comet-ml/opik-mcp",
+   "owner": "comet-ml",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/31487821?v=4",
+   "stars": 226,
+   "forks": 37,
+   "open_issues": 11,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T20:41:54Z",
+   "created_at": "2025-03-11T16:31:03Z",
+   "description": "Model Context Protocol (MCP) server for Opik, the open-source LLM observability and evaluation platform, built by Comet. Read traces, log scores, and manage prompts from Claude Code, Cursor, or VS Code.",
+   "topics": [
+    "claude-code",
+    "generative-ai",
+    "llm-observability",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "opik",
+    "python"
+   ],
+   "category": "Observability",
+   "momentum": 60,
+   "rank": 111
   },
   {
    "name": "Argus",
@@ -3655,12 +3736,12 @@
    "url": "https://github.com/gy15901580825/Argus",
    "owner": "gy15901580825",
    "owner_avatar": "https://avatars.githubusercontent.com/u/59456306?v=4",
-   "stars": 222,
+   "stars": 223,
    "forks": 36,
-   "open_issues": 1,
+   "open_issues": 2,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T07:02:37Z",
+   "pushed_at": "2026-12-07T18:55:21Z",
    "created_at": "2026-05-28T04:30:38Z",
    "description": "Open-source red-team testing for AI agents. 335 bundled probes with OWASP LLM Top 10, MITRE ATLAS, and NIST AI RMF mappings. Selected probes use recorded browser requests, MCP tool calls, or mock payments. CLI, SARIF, GitHub Action.",
    "topics": [
@@ -3687,7 +3768,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 60,
-   "rank": 109
+   "rank": 112
   },
   {
    "name": "OrcaReplay",
@@ -3696,8 +3777,8 @@
    "url": "https://github.com/Continuum-AI-Corp/OrcaReplay",
    "owner": "Continuum-AI-Corp",
    "owner_avatar": "https://avatars.githubusercontent.com/u/273996259?v=4",
-   "stars": 1283,
-   "forks": 190,
+   "stars": 1287,
+   "forks": 191,
    "open_issues": 3,
    "language": "TypeScript",
    "license": "Apache-2.0",
@@ -3723,7 +3804,7 @@
    ],
    "category": "Observability",
    "momentum": 59,
-   "rank": 110
+   "rank": 113
   },
   {
    "name": "ai-llm-red-team-handbook",
@@ -3743,7 +3824,7 @@
    "topics": [],
    "category": "Red Teaming & Safety",
    "momentum": 59,
-   "rank": 111
+   "rank": 114
   },
   {
    "name": "UltraEval-Audio",
@@ -3774,68 +3855,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 59,
-   "rank": 112
-  },
-  {
-   "name": "hub",
-   "full_name": "traceloop/hub",
-   "slug": "traceloop-hub",
-   "url": "https://github.com/traceloop/hub",
-   "owner": "traceloop",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/125419530?v=4",
-   "stars": 236,
-   "forks": 33,
-   "open_issues": 13,
-   "language": "Rust",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-29T12:55:05Z",
-   "created_at": "2024-10-24T13:43:43Z",
-   "description": "High-scale LLM gateway, written in Rust. OpenTelemetry-based observability included",
-   "topics": [
-    "artificial-intelligence",
-    "datascience",
-    "generative-ai",
-    "llm",
-    "llmops",
-    "ml",
-    "model-monitoring",
-    "observability",
-    "open-source",
-    "opentelemetry",
-    "rust"
-   ],
-   "category": "Observability",
-   "momentum": 59,
-   "rank": 113
-  },
-  {
-   "name": "opik-mcp",
-   "full_name": "comet-ml/opik-mcp",
-   "slug": "comet-ml-opik-mcp",
-   "url": "https://github.com/comet-ml/opik-mcp",
-   "owner": "comet-ml",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/31487821?v=4",
-   "stars": 226,
-   "forks": 37,
-   "open_issues": 11,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T16:42:13Z",
-   "created_at": "2025-03-11T16:31:03Z",
-   "description": "Model Context Protocol (MCP) server for Opik, the open-source LLM observability and evaluation platform, built by Comet. Read traces, log scores, and manage prompts from Claude Code, Cursor, or VS Code.",
-   "topics": [
-    "claude-code",
-    "generative-ai",
-    "llm-observability",
-    "mcp",
-    "mcp-server",
-    "model-context-protocol",
-    "opik",
-    "python"
-   ],
-   "category": "Observability",
-   "momentum": 59,
-   "rank": 114
+   "rank": 115
   },
   {
    "name": "Awesome-RAG-Evaluation",
@@ -3855,58 +3875,7 @@
    "topics": [],
    "category": "RAG Eval",
    "momentum": 59,
-   "rank": 115
-  },
-  {
-   "name": "PAKGOV-RAG-project",
-   "full_name": "salikhussain71-code/PAKGOV-RAG-project",
-   "slug": "salikhussain71-code-pakgov-rag-project",
-   "url": "https://github.com/salikhussain71-code/PAKGOV-RAG-project",
-   "owner": "salikhussain71-code",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/271632164?v=4",
-   "stars": 137,
-   "forks": 8,
-   "open_issues": 2,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-21T17:43:03Z",
-   "created_at": "2026-09-17T10:31:00Z",
-   "description": "Research project on bilingual Urdu-English retrieval-augmented generation for Pakistani government and legal documents, with OCR, hybrid retrieval, citation grounding, and evaluation.",
-   "topics": [
-    "artificial-intelligence",
-    "information-retrieval",
-    "legal-nlp",
-    "low-resource-languages",
-    "nlp",
-    "ocr",
-    "rag",
-    "retrieval-augmented-generation",
-    "transformers",
-    "urdu-nlp"
-   ],
-   "category": "RAG Eval",
-   "momentum": 59,
    "rank": 116
-  },
-  {
-   "name": "promptimize",
-   "full_name": "preset-io/promptimize",
-   "slug": "preset-io-promptimize",
-   "url": "https://github.com/preset-io/promptimize",
-   "owner": "preset-io",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/45908173?v=4",
-   "stars": 495,
-   "forks": 42,
-   "open_issues": 17,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-02T22:34:53Z",
-   "created_at": "2023-04-04T15:34:08Z",
-   "description": "Promptimize is a prompt engineering evaluation and testing toolkit.",
-   "topics": [],
-   "category": "Eval Frameworks",
-   "momentum": 58,
-   "rank": 117
   },
   {
    "name": "AgentEval",
@@ -3936,34 +3905,56 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 58,
+   "rank": 117
+  },
+  {
+   "name": "PAKGOV-RAG-project",
+   "full_name": "salikhussain71-code/PAKGOV-RAG-project",
+   "slug": "salikhussain71-code-pakgov-rag-project",
+   "url": "https://github.com/salikhussain71-code/PAKGOV-RAG-project",
+   "owner": "salikhussain71-code",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/271632164?v=4",
+   "stars": 137,
+   "forks": 8,
+   "open_issues": 2,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-11-21T17:43:03Z",
+   "created_at": "2026-09-17T10:31:00Z",
+   "description": "Research project on bilingual Urdu-English retrieval-augmented generation for Pakistani government and legal documents, with OCR, hybrid retrieval, citation grounding, and evaluation.",
+   "topics": [
+    "artificial-intelligence",
+    "information-retrieval",
+    "legal-nlp",
+    "low-resource-languages",
+    "nlp",
+    "ocr",
+    "rag",
+    "retrieval-augmented-generation",
+    "transformers",
+    "urdu-nlp"
+   ],
+   "category": "RAG Eval",
+   "momentum": 58,
    "rank": 118
   },
   {
-   "name": "RAG-FiT",
-   "full_name": "IntelLabs/RAG-FiT",
-   "slug": "intellabs-rag-fit",
-   "url": "https://github.com/IntelLabs/RAG-FiT",
-   "owner": "IntelLabs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/1492758?v=4",
-   "stars": 764,
-   "forks": 61,
-   "open_issues": 2,
+   "name": "promptimize",
+   "full_name": "preset-io/promptimize",
+   "slug": "preset-io-promptimize",
+   "url": "https://github.com/preset-io/promptimize",
+   "owner": "preset-io",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/45908173?v=4",
+   "stars": 495,
+   "forks": 42,
+   "open_issues": 17,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-10-15T16:22:53Z",
-   "created_at": "2024-07-23T13:20:35Z",
-   "description": "Framework for enhancing LLMs for RAG tasks using fine-tuning.",
-   "topics": [
-    "evaluation",
-    "fine-tuning",
-    "information-retrieval",
-    "llm",
-    "nlp",
-    "question-answering",
-    "rag",
-    "semantic-search"
-   ],
-   "category": "RAG Eval",
+   "pushed_at": "2026-11-02T22:34:53Z",
+   "created_at": "2023-04-04T15:34:08Z",
+   "description": "Promptimize is a prompt engineering evaluation and testing toolkit.",
+   "topics": [],
+   "category": "Eval Frameworks",
    "momentum": 57,
    "rank": 119
   },
@@ -3974,9 +3965,9 @@
    "url": "https://github.com/tugkanboz/awesome-ai-testing",
    "owner": "tugkanboz",
    "owner_avatar": "https://avatars.githubusercontent.com/u/17913643?v=4",
-   "stars": 213,
-   "forks": 100,
-   "open_issues": 23,
+   "stars": 215,
+   "forks": 101,
+   "open_issues": 24,
    "language": "",
    "license": "CC0-1.0",
    "pushed_at": "2026-11-25T08:55:50Z",
@@ -4005,9 +3996,9 @@
    "url": "https://github.com/SeasX/SeasAGI",
    "owner": "SeasX",
    "owner_avatar": "https://avatars.githubusercontent.com/u/16495747?v=4",
-   "stars": 143,
+   "stars": 144,
    "forks": 6,
-   "open_issues": 2,
+   "open_issues": 3,
    "language": "Go",
    "license": "AGPL-3.0",
    "pushed_at": "2026-12-03T23:38:07Z",
@@ -4030,7 +4021,7 @@
    "open_issues": 6,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T13:51:45Z",
+   "pushed_at": "2026-12-07T16:01:25Z",
    "created_at": "2026-01-15T14:56:45Z",
    "description": "One interface for 1,000+ LLMs, with zero-code switching and built-in observability. (GPT 6 / Claude 5 / Gemini 4)",
    "topics": [
@@ -4047,26 +4038,6 @@
    "category": "Observability",
    "momentum": 57,
    "rank": 122
-  },
-  {
-   "name": "helm",
-   "full_name": "stanford-crfm/helm",
-   "slug": "stanford-crfm-helm",
-   "url": "https://github.com/stanford-crfm/helm",
-   "owner": "stanford-crfm",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/75054807?v=4",
-   "stars": 2987,
-   "forks": 444,
-   "open_issues": 134,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-09-01T01:33:19Z",
-   "created_at": "2021-11-29T08:53:17Z",
-   "description": "Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford for holistic, reproducible and transparent evaluation of foundation models, including large language models (LLMs) and multimodal models.",
-   "topics": [],
-   "category": "Eval Frameworks",
-   "momentum": 56,
-   "rank": 123
   },
   {
    "name": "PIXIU",
@@ -4102,6 +4073,35 @@
    ],
    "category": "Benchmarks",
    "momentum": 56,
+   "rank": 123
+  },
+  {
+   "name": "RAG-FiT",
+   "full_name": "IntelLabs/RAG-FiT",
+   "slug": "intellabs-rag-fit",
+   "url": "https://github.com/IntelLabs/RAG-FiT",
+   "owner": "IntelLabs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/1492758?v=4",
+   "stars": 764,
+   "forks": 61,
+   "open_issues": 2,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-10-15T16:22:53Z",
+   "created_at": "2024-07-23T13:20:35Z",
+   "description": "Framework for enhancing LLMs for RAG tasks using fine-tuning.",
+   "topics": [
+    "evaluation",
+    "fine-tuning",
+    "information-retrieval",
+    "llm",
+    "nlp",
+    "question-answering",
+    "rag",
+    "semantic-search"
+   ],
+   "category": "RAG Eval",
+   "momentum": 56,
    "rank": 124
   },
   {
@@ -4111,8 +4111,8 @@
    "url": "https://github.com/AISecurityConsortium/AIGoat",
    "owner": "AISecurityConsortium",
    "owner_avatar": "https://avatars.githubusercontent.com/u/229268502?v=4",
-   "stars": 572,
-   "forks": 154,
+   "stars": 578,
+   "forks": 156,
    "open_issues": 6,
    "language": "Python",
    "license": "Apache-2.0",
@@ -4179,6 +4179,149 @@
    "rank": 126
   },
   {
+   "name": "LLMSecurityGuide",
+   "full_name": "requie/LLMSecurityGuide",
+   "slug": "requie-llmsecurityguide",
+   "url": "https://github.com/requie/LLMSecurityGuide",
+   "owner": "requie",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/8768293?v=4",
+   "stars": 167,
+   "forks": 22,
+   "open_issues": 2,
+   "language": "",
+   "license": "",
+   "pushed_at": "2026-11-26T06:11:20Z",
+   "created_at": "2025-10-07T23:18:36Z",
+   "description": "A comprehensive reference for securing Large Language Models (LLMs). Covers OWASP GenAI Top-10 risks, prompt injection, adversarial attacks, real-world incidents, and practical defenses. Includes catalogs of red-teaming tools, guardrails, and mitigation strategies to help developers, researchers, and security teams deploy AI responsibly.",
+   "topics": [
+    "ai-safety",
+    "ai-security",
+    "ai-security-tool",
+    "generative-ai-security",
+    "generative-ai-security-assurance",
+    "llm-security",
+    "llm-security-compliance-prompt-injection",
+    "llm-vulnerabilities",
+    "offensive-security",
+    "prompt-injection",
+    "prompt-injection-defense",
+    "prompt-injection-llm-security",
+    "red-teaming"
+   ],
+   "category": "Red Teaming & Safety",
+   "momentum": 56,
+   "rank": 127
+  },
+  {
+   "name": "traccia-py",
+   "full_name": "traccia-ai/traccia-py",
+   "slug": "traccia-ai-traccia-py",
+   "url": "https://github.com/traccia-ai/traccia-py",
+   "owner": "traccia-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/256045371?v=4",
+   "stars": 148,
+   "forks": 30,
+   "open_issues": 16,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-27T20:17:26Z",
+   "created_at": "2026-01-21T16:12:57Z",
+   "description": "OpenTelemetry-native SDK for AI agent observability, tracing, evaluation, debugging, governance, and runtime policy enforcement. Framework-agnostic and built for OpenAI Agents, LangGraph, CrewAI, and LLM applications in production.",
+   "topics": [
+    "agent",
+    "agent-debugging",
+    "agent-governance",
+    "agent-governance-autonomous-systems",
+    "agent-monitoring",
+    "agent-monitoring-policy-engine",
+    "agent-optimization",
+    "agent-policies",
+    "agentic-ai",
+    "ai",
+    "observability"
+   ],
+   "category": "Observability",
+   "momentum": 56,
+   "rank": 128
+  },
+  {
+   "name": "tribunal",
+   "full_name": "georgeguimaraes/tribunal",
+   "slug": "georgeguimaraes-tribunal",
+   "url": "https://github.com/georgeguimaraes/tribunal",
+   "owner": "georgeguimaraes",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/2929?v=4",
+   "stars": 122,
+   "forks": 3,
+   "open_issues": 4,
+   "language": "Elixir",
+   "license": "MIT",
+   "pushed_at": "2026-12-07T00:06:53Z",
+   "created_at": "2026-01-12T11:42:30Z",
+   "description": "LLM evaluation framework for Elixir: evaluate and test LLM outputs, detect hallucinations, measure response quality",
+   "topics": [
+    "ai",
+    "elixir",
+    "evaluation",
+    "hallucination-detection",
+    "llm",
+    "llm-evaluation",
+    "testing"
+   ],
+   "category": "Eval Frameworks",
+   "momentum": 56,
+   "rank": 129
+  },
+  {
+   "name": "generative-ai-project-template",
+   "full_name": "AmineDjeghri/generative-ai-project-template",
+   "slug": "aminedjeghri-generative-ai-project-template",
+   "url": "https://github.com/AmineDjeghri/generative-ai-project-template",
+   "owner": "AmineDjeghri",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/32715913?v=4",
+   "stars": 120,
+   "forks": 12,
+   "open_issues": 8,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-07T09:06:26Z",
+   "created_at": "2024-12-05T17:11:09Z",
+   "description": "Template for a new generative ai project using uv, nicegui, fastapi, llms (cloud & local with litellm and ollama, cpu/gpu) and langfuse for llm observability",
+   "topics": [
+    "azureopenai",
+    "linux",
+    "macos",
+    "mkdocs",
+    "mlops",
+    "openai",
+    "python",
+    "ubuntu"
+   ],
+   "category": "Observability",
+   "momentum": 56,
+   "rank": 130
+  },
+  {
+   "name": "helm",
+   "full_name": "stanford-crfm/helm",
+   "slug": "stanford-crfm-helm",
+   "url": "https://github.com/stanford-crfm/helm",
+   "owner": "stanford-crfm",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/75054807?v=4",
+   "stars": 2988,
+   "forks": 445,
+   "open_issues": 134,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-09-01T01:33:19Z",
+   "created_at": "2021-11-29T08:53:17Z",
+   "description": "Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford for holistic, reproducible and transparent evaluation of foundation models, including large language models (LLMs) and multimodal models.",
+   "topics": [],
+   "category": "Eval Frameworks",
+   "momentum": 55,
+   "rank": 131
+  },
+  {
    "name": "ai_for_the_win",
    "full_name": "depalmar/ai_for_the_win",
    "slug": "depalmar-ai-for-the-win",
@@ -4216,134 +4359,8 @@
     "xdr"
    ],
    "category": "Red Teaming & Safety",
-   "momentum": 56,
-   "rank": 127
-  },
-  {
-   "name": "LLMSecurityGuide",
-   "full_name": "requie/LLMSecurityGuide",
-   "slug": "requie-llmsecurityguide",
-   "url": "https://github.com/requie/LLMSecurityGuide",
-   "owner": "requie",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/8768293?v=4",
-   "stars": 166,
-   "forks": 22,
-   "open_issues": 2,
-   "language": "",
-   "license": "",
-   "pushed_at": "2026-11-26T06:11:20Z",
-   "created_at": "2025-10-07T23:18:36Z",
-   "description": "A comprehensive reference for securing Large Language Models (LLMs). Covers OWASP GenAI Top-10 risks, prompt injection, adversarial attacks, real-world incidents, and practical defenses. Includes catalogs of red-teaming tools, guardrails, and mitigation strategies to help developers, researchers, and security teams deploy AI responsibly.",
-   "topics": [
-    "ai-safety",
-    "ai-security",
-    "ai-security-tool",
-    "generative-ai-security",
-    "generative-ai-security-assurance",
-    "llm-security",
-    "llm-security-compliance-prompt-injection",
-    "llm-vulnerabilities",
-    "offensive-security",
-    "prompt-injection",
-    "prompt-injection-defense",
-    "prompt-injection-llm-security",
-    "red-teaming"
-   ],
-   "category": "Red Teaming & Safety",
-   "momentum": 56,
-   "rank": 128
-  },
-  {
-   "name": "traccia-py",
-   "full_name": "traccia-ai/traccia-py",
-   "slug": "traccia-ai-traccia-py",
-   "url": "https://github.com/traccia-ai/traccia-py",
-   "owner": "traccia-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/256045371?v=4",
-   "stars": 148,
-   "forks": 28,
-   "open_issues": 12,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-27T20:17:26Z",
-   "created_at": "2026-01-21T16:12:57Z",
-   "description": "OpenTelemetry-native SDK for AI agent observability, tracing, evaluation, debugging, governance, and runtime policy enforcement. Framework-agnostic and built for OpenAI Agents, LangGraph, CrewAI, and LLM applications in production.",
-   "topics": [
-    "agent",
-    "agent-debugging",
-    "agent-governance",
-    "agent-governance-autonomous-systems",
-    "agent-monitoring",
-    "agent-monitoring-policy-engine",
-    "agent-optimization",
-    "agent-policies",
-    "agentic-ai",
-    "ai",
-    "observability"
-   ],
-   "category": "Observability",
-   "momentum": 56,
-   "rank": 129
-  },
-  {
-   "name": "generative-ai-project-template",
-   "full_name": "AmineDjeghri/generative-ai-project-template",
-   "slug": "aminedjeghri-generative-ai-project-template",
-   "url": "https://github.com/AmineDjeghri/generative-ai-project-template",
-   "owner": "AmineDjeghri",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/32715913?v=4",
-   "stars": 120,
-   "forks": 12,
-   "open_issues": 6,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-06T02:02:01Z",
-   "created_at": "2024-12-05T17:11:09Z",
-   "description": "Template for a new generative ai project using uv, nicegui, fastapi, llms (cloud & local with litellm and ollama, cpu/gpu) and langfuse for llm observability",
-   "topics": [
-    "azureopenai",
-    "linux",
-    "macos",
-    "mkdocs",
-    "mlops",
-    "openai",
-    "python",
-    "ubuntu"
-   ],
-   "category": "Observability",
-   "momentum": 56,
-   "rank": 130
-  },
-  {
-   "name": "RouterArena",
-   "full_name": "RouteWorks/RouterArena",
-   "slug": "routeworks-routerarena",
-   "url": "https://github.com/RouteWorks/RouterArena",
-   "owner": "RouteWorks",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/235972115?v=4",
-   "stars": 163,
-   "forks": 77,
-   "open_issues": 46,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-16T19:07:21Z",
-   "created_at": "2025-10-05T18:38:19Z",
-   "description": "RouterArena: An open framework for evaluating LLM routers with standardized datasets, metrics, an automated framework, and a live leaderboard.",
-   "topics": [
-    "arena",
-    "llm",
-    "llm-router",
-    "llm-routing",
-    "multi-agent",
-    "multi-agent-systems",
-    "router-benchmark",
-    "router-evaluation",
-    "router-leaderboard",
-    "routing"
-   ],
-   "category": "Agent Eval",
    "momentum": 55,
-   "rank": 131
+   "rank": 132
   },
   {
    "name": "tma1",
@@ -4384,34 +4401,6 @@
    ],
    "category": "Observability",
    "momentum": 55,
-   "rank": 132
-  },
-  {
-   "name": "tribunal",
-   "full_name": "georgeguimaraes/tribunal",
-   "slug": "georgeguimaraes-tribunal",
-   "url": "https://github.com/georgeguimaraes/tribunal",
-   "owner": "georgeguimaraes",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/2929?v=4",
-   "stars": 122,
-   "forks": 3,
-   "open_issues": 2,
-   "language": "Elixir",
-   "license": "MIT",
-   "pushed_at": "2026-11-30T00:07:37Z",
-   "created_at": "2026-01-12T11:42:30Z",
-   "description": "LLM evaluation framework for Elixir: evaluate and test LLM outputs, detect hallucinations, measure response quality",
-   "topics": [
-    "ai",
-    "elixir",
-    "evaluation",
-    "hallucination-detection",
-    "llm",
-    "llm-evaluation",
-    "testing"
-   ],
-   "category": "Eval Frameworks",
-   "momentum": 55,
    "rank": 133
   },
   {
@@ -4449,12 +4438,12 @@
    "url": "https://github.com/promptfoo/promptfoo-action",
    "owner": "promptfoo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/137907881?v=4",
-   "stars": 84,
+   "stars": 85,
    "forks": 36,
-   "open_issues": 11,
+   "open_issues": 12,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-06T06:33:58Z",
+   "pushed_at": "2026-12-07T01:09:34Z",
    "created_at": "2023-06-21T03:10:38Z",
    "description": "The GitHub Action for Promptfoo.  Test your prompts, agents, and RAGs. AI Red teaming, pentesting, and vulnerability scanning for LLMs. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.",
    "topics": [
@@ -4516,7 +4505,7 @@
    "url": "https://github.com/LumosLab-Innovation/OpenHunterAI",
    "owner": "LumosLab-Innovation",
    "owner_avatar": "https://avatars.githubusercontent.com/u/289335884?v=4",
-   "stars": 348,
+   "stars": 349,
    "forks": 64,
    "open_issues": 1,
    "language": "TypeScript",
@@ -4541,13 +4530,44 @@
    "rank": 137
   },
   {
+   "name": "RouterArena",
+   "full_name": "RouteWorks/RouterArena",
+   "slug": "routeworks-routerarena",
+   "url": "https://github.com/RouteWorks/RouterArena",
+   "owner": "RouteWorks",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/235972115?v=4",
+   "stars": 164,
+   "forks": 77,
+   "open_issues": 46,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-16T19:07:21Z",
+   "created_at": "2025-10-05T18:38:19Z",
+   "description": "RouterArena: An open framework for evaluating LLM routers with standardized datasets, metrics, an automated framework, and a live leaderboard.",
+   "topics": [
+    "arena",
+    "llm",
+    "llm-router",
+    "llm-routing",
+    "multi-agent",
+    "multi-agent-systems",
+    "router-benchmark",
+    "router-evaluation",
+    "router-leaderboard",
+    "routing"
+   ],
+   "category": "Agent Eval",
+   "momentum": 54,
+   "rank": 138
+  },
+  {
    "name": "nuguard",
    "full_name": "NuGuardAI/nuguard",
    "slug": "nuguardai-nuguard",
    "url": "https://github.com/NuGuardAI/nuguard",
    "owner": "NuGuardAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/227518070?v=4",
-   "stars": 73,
+   "stars": 74,
    "forks": 24,
    "open_issues": 30,
    "language": "Python",
@@ -4577,7 +4597,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 54,
-   "rank": 138
+   "rank": 139
   },
   {
    "name": "Video-ChatGPT",
@@ -4586,7 +4606,7 @@
    "url": "https://github.com/mbzuai-oryx/Video-ChatGPT",
    "owner": "mbzuai-oryx",
    "owner_avatar": "https://avatars.githubusercontent.com/u/133966423?v=4",
-   "stars": 1517,
+   "stars": 1516,
    "forks": 132,
    "open_issues": 28,
    "language": "Python",
@@ -4609,7 +4629,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 53,
-   "rank": 139
+   "rank": 140
   },
   {
    "name": "meta-agents-research-environments",
@@ -4618,7 +4638,7 @@
    "url": "https://github.com/facebookresearch/meta-agents-research-environments",
    "owner": "facebookresearch",
    "owner_avatar": "https://avatars.githubusercontent.com/u/16943930?v=4",
-   "stars": 588,
+   "stars": 589,
    "forks": 89,
    "open_issues": 62,
    "language": "Python",
@@ -4643,51 +4663,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 53,
-   "rank": 140
-  },
-  {
-   "name": "AgentPoison",
-   "full_name": "AI-secure/AgentPoison",
-   "slug": "ai-secure-agentpoison",
-   "url": "https://github.com/AI-secure/AgentPoison",
-   "owner": "AI-secure",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/61308241?v=4",
-   "stars": 261,
-   "forks": 37,
-   "open_issues": 3,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-10-23T09:01:30Z",
-   "created_at": "2024-03-22T10:39:10Z",
-   "description": "[NeurIPS 2024] Official implementation for \"AgentPoison: Red-teaming LLM Agents via Memory or Knowledge Base Backdoor Poisoning\"",
-   "topics": [
-    "llm-agent",
-    "red-team",
-    "retrieval-augmented-generation"
-   ],
-   "category": "Red Teaming & Safety",
-   "momentum": 53,
    "rank": 141
-  },
-  {
-   "name": "Jailbreaker-CE",
-   "full_name": "SpecterOps/Jailbreaker-CE",
-   "slug": "specterops-jailbreaker-ce",
-   "url": "https://github.com/SpecterOps/Jailbreaker-CE",
-   "owner": "SpecterOps",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/25406560?v=4",
-   "stars": 122,
-   "forks": 7,
-   "open_issues": 7,
-   "language": "Python",
-   "license": "BSD-3-Clause",
-   "pushed_at": "2026-11-14T00:22:23Z",
-   "created_at": "2026-06-26T15:46:36Z",
-   "description": "Jailbreaker is a local evaluation tool for testing chatbot and agent-style systems against jailbreak, prompt-injection, and related failure modes.",
-   "topics": [],
-   "category": "Red Teaming & Safety",
-   "momentum": 53,
-   "rank": 142
   },
   {
    "name": "hibayes",
@@ -4698,10 +4674,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/19221939?v=4",
    "stars": 64,
    "forks": 15,
-   "open_issues": 5,
+   "open_issues": 6,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-04T21:33:33Z",
+   "pushed_at": "2026-12-07T21:18:14Z",
    "created_at": "2025-04-24T15:32:48Z",
    "description": "A Python package for analysing data from Inspect logs using statistical modeling techniques presented in \"HiBayES: A Hierarchical Bayesian Modeling Framework for AI Evaluation Statistics.\"",
    "topics": [
@@ -4727,7 +4703,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 53,
-   "rank": 143
+   "rank": 142
   },
   {
    "name": "open-rag-eval",
@@ -4754,7 +4730,51 @@
    ],
    "category": "RAG Eval",
    "momentum": 52,
+   "rank": 143
+  },
+  {
+   "name": "AgentPoison",
+   "full_name": "AI-secure/AgentPoison",
+   "slug": "ai-secure-agentpoison",
+   "url": "https://github.com/AI-secure/AgentPoison",
+   "owner": "AI-secure",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/61308241?v=4",
+   "stars": 262,
+   "forks": 37,
+   "open_issues": 3,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-10-23T09:01:30Z",
+   "created_at": "2024-03-22T10:39:10Z",
+   "description": "[NeurIPS 2024] Official implementation for \"AgentPoison: Red-teaming LLM Agents via Memory or Knowledge Base Backdoor Poisoning\"",
+   "topics": [
+    "llm-agent",
+    "red-team",
+    "retrieval-augmented-generation"
+   ],
+   "category": "Red Teaming & Safety",
+   "momentum": 52,
    "rank": 144
+  },
+  {
+   "name": "Jailbreaker-CE",
+   "full_name": "SpecterOps/Jailbreaker-CE",
+   "slug": "specterops-jailbreaker-ce",
+   "url": "https://github.com/SpecterOps/Jailbreaker-CE",
+   "owner": "SpecterOps",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/25406560?v=4",
+   "stars": 123,
+   "forks": 7,
+   "open_issues": 7,
+   "language": "Python",
+   "license": "BSD-3-Clause",
+   "pushed_at": "2026-11-14T00:22:23Z",
+   "created_at": "2026-06-26T15:46:36Z",
+   "description": "Jailbreaker is a local evaluation tool for testing chatbot and agent-style systems against jailbreak, prompt-injection, and related failure modes.",
+   "topics": [],
+   "category": "Red Teaming & Safety",
+   "momentum": 52,
+   "rank": 145
   },
   {
    "name": "Jase-CI",
@@ -4779,7 +4799,37 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 52,
-   "rank": 145
+   "rank": 146
+  },
+  {
+   "name": "ragrank",
+   "full_name": "izam-mohammed/ragrank",
+   "slug": "izam-mohammed-ragrank",
+   "url": "https://github.com/izam-mohammed/ragrank",
+   "owner": "izam-mohammed",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/106471909?v=4",
+   "stars": 47,
+   "forks": 15,
+   "open_issues": 2,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-07T18:12:40Z",
+   "created_at": "2024-02-17T18:32:08Z",
+   "description": "🎯 Your free LLM evaluation toolkit helps you assess the accuracy of facts, how well it understands context, its tone, and more. This helps you see how good your LLM applications are.",
+   "topics": [
+    "evaluation",
+    "language-model",
+    "llm",
+    "llm-eval",
+    "llmops",
+    "machine-learning",
+    "prompt-engineering",
+    "python",
+    "rag"
+   ],
+   "category": "RAG Eval",
+   "momentum": 52,
+   "rank": 147
   },
   {
    "name": "evals",
@@ -4788,8 +4838,8 @@
    "url": "https://github.com/openai/evals",
    "owner": "openai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-   "stars": 19843,
-   "forks": 3140,
+   "stars": 19851,
+   "forks": 3141,
    "open_issues": 359,
    "language": "Python",
    "license": "NOASSERTION",
@@ -4799,7 +4849,7 @@
    "topics": [],
    "category": "Benchmarks",
    "momentum": 51,
-   "rank": 146
+   "rank": 148
   },
   {
    "name": "Awesome-AI4Med",
@@ -4808,7 +4858,7 @@
    "url": "https://github.com/FreedomIntelligence/Awesome-AI4Med",
    "owner": "FreedomIntelligence",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127706844?v=4",
-   "stars": 2919,
+   "stars": 2923,
    "forks": 498,
    "open_issues": 3,
    "language": "",
@@ -4827,38 +4877,8 @@
     "models"
    ],
    "category": "Benchmarks",
-   "momentum": 51,
-   "rank": 147
-  },
-  {
-   "name": "ragrank",
-   "full_name": "izam-mohammed/ragrank",
-   "slug": "izam-mohammed-ragrank",
-   "url": "https://github.com/izam-mohammed/ragrank",
-   "owner": "izam-mohammed",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/106471909?v=4",
-   "stars": 47,
-   "forks": 15,
-   "open_issues": 1,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-01T10:07:54Z",
-   "created_at": "2024-02-17T18:32:08Z",
-   "description": "🎯 Your free LLM evaluation toolkit helps you assess the accuracy of facts, how well it understands context, its tone, and more. This helps you see how good your LLM applications are.",
-   "topics": [
-    "evaluation",
-    "language-model",
-    "llm",
-    "llm-eval",
-    "llmops",
-    "machine-learning",
-    "prompt-engineering",
-    "python",
-    "rag"
-   ],
-   "category": "RAG Eval",
-   "momentum": 51,
-   "rank": 148
+   "momentum": 50,
+   "rank": 149
   },
   {
    "name": "smallcode",
@@ -4878,7 +4898,7 @@
    "topics": [],
    "category": "Agent Eval",
    "momentum": 50,
-   "rank": 149
+   "rank": 150
   },
   {
    "name": "llm-bridge",
@@ -4895,26 +4915,6 @@
    "pushed_at": "2026-10-02T18:37:40Z",
    "created_at": "2025-07-04T23:16:20Z",
    "description": "Interoperability between input formats of various LLMs, with observability, error handling, etc. built in.",
-   "topics": [],
-   "category": "Observability",
-   "momentum": 50,
-   "rank": 150
-  },
-  {
-   "name": "SakikoMind",
-   "full_name": "ConstantineChenn/SakikoMind",
-   "slug": "constantinechenn-sakikomind",
-   "url": "https://github.com/ConstantineChenn/SakikoMind",
-   "owner": "ConstantineChenn",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/314436326?v=4",
-   "stars": 113,
-   "forks": 0,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "",
-   "pushed_at": "2026-10-31T07:07:48Z",
-   "created_at": "2026-08-07T21:52:01Z",
-   "description": "Enterprise AI customer-service Agent platform featuring hybrid intent recognition, multi-agent orchestration, MCP-powered RAG, dynamic Skills, memory, human handoff, observability and evaluation. 小祥智能客服系统，支持可追溯、可观测与云端部署。",
    "topics": [],
    "category": "Observability",
    "momentum": 50,
@@ -4967,7 +4967,7 @@
    "url": "https://github.com/raga-ai-hub/RagaAI-Catalyst",
    "owner": "raga-ai-hub",
    "owner_avatar": "https://avatars.githubusercontent.com/u/161833182?v=4",
-   "stars": 16195,
+   "stars": 16192,
    "forks": 3568,
    "open_issues": 49,
    "language": "Python",
@@ -4994,6 +4994,26 @@
    "rank": 153
   },
   {
+   "name": "SakikoMind",
+   "full_name": "ConstantineChenn/SakikoMind",
+   "slug": "constantinechenn-sakikomind",
+   "url": "https://github.com/ConstantineChenn/SakikoMind",
+   "owner": "ConstantineChenn",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/314436326?v=4",
+   "stars": 113,
+   "forks": 0,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "",
+   "pushed_at": "2026-10-31T07:07:48Z",
+   "created_at": "2026-08-07T21:52:01Z",
+   "description": "Enterprise AI customer-service Agent platform featuring hybrid intent recognition, multi-agent orchestration, MCP-powered RAG, dynamic Skills, memory, human handoff, observability and evaluation. 小祥智能客服系统，支持可追溯、可观测与云端部署。",
+   "topics": [],
+   "category": "Observability",
+   "momentum": 49,
+   "rank": 154
+  },
+  {
    "name": "ares",
    "full_name": "dreadnode/ares",
    "slug": "dreadnode-ares",
@@ -5011,7 +5031,7 @@
    "topics": [],
    "category": "Agent Eval",
    "momentum": 49,
-   "rank": 154
+   "rank": 155
   },
   {
    "name": "skillcheck",
@@ -5052,7 +5072,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 49,
-   "rank": 155
+   "rank": 156
   },
   {
    "name": "tensorzero",
@@ -5061,8 +5081,8 @@
    "url": "https://github.com/tensorzero/tensorzero",
    "owner": "tensorzero",
    "owner_avatar": "https://avatars.githubusercontent.com/u/148420822?v=4",
-   "stars": 11700,
-   "forks": 970,
+   "stars": 11701,
+   "forks": 971,
    "open_issues": 390,
    "language": "Rust",
    "license": "Apache-2.0",
@@ -5093,7 +5113,7 @@
    ],
    "category": "Observability",
    "momentum": 48,
-   "rank": 156
+   "rank": 157
   },
   {
    "name": "rag-in-action",
@@ -5102,8 +5122,8 @@
    "url": "https://github.com/huangjia2019/rag-in-action",
    "owner": "huangjia2019",
    "owner_avatar": "https://avatars.githubusercontent.com/u/48795276?v=4",
-   "stars": 864,
-   "forks": 336,
+   "stars": 865,
+   "forks": 338,
    "open_issues": 4,
    "language": "Jupyter Notebook",
    "license": "",
@@ -5118,7 +5138,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 48,
-   "rank": 157
+   "rank": 158
   },
   {
    "name": "ClawProBench",
@@ -5146,7 +5166,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 48,
-   "rank": 158
+   "rank": 159
   },
   {
    "name": "EnterpriseRAG-Bench",
@@ -5155,8 +5175,8 @@
    "url": "https://github.com/onyx-dot-app/EnterpriseRAG-Bench",
    "owner": "onyx-dot-app",
    "owner_avatar": "https://avatars.githubusercontent.com/u/131946000?v=4",
-   "stars": 652,
-   "forks": 76,
+   "stars": 653,
+   "forks": 77,
    "open_issues": 13,
    "language": "",
    "license": "MIT",
@@ -5186,7 +5206,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 48,
-   "rank": 159
+   "rank": 160
   },
   {
    "name": "llm-gateway-comparison",
@@ -5217,7 +5237,7 @@
    ],
    "category": "Observability",
    "momentum": 48,
-   "rank": 160
+   "rank": 161
   },
   {
    "name": "BinaryAudit",
@@ -5244,31 +5264,6 @@
    ],
    "category": "Agent Eval",
    "momentum": 48,
-   "rank": 161
-  },
-  {
-   "name": "promptly",
-   "full_name": "equinor/promptly",
-   "slug": "equinor-promptly",
-   "url": "https://github.com/equinor/promptly",
-   "owner": "equinor",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/525862?v=4",
-   "stars": 30,
-   "forks": 3,
-   "open_issues": 0,
-   "language": "Jupyter Notebook",
-   "license": "CC-BY-4.0",
-   "pushed_at": "2026-11-25T08:57:54Z",
-   "created_at": "2024-02-12T08:08:15Z",
-   "description": "A prompt collection for testing and evaluation of LLMs.",
-   "topics": [
-    "chatgpt",
-    "llm-evaluation",
-    "prompt-engineering",
-    "prompts"
-   ],
-   "category": "Eval Frameworks",
-   "momentum": 48,
    "rank": 162
   },
   {
@@ -5278,7 +5273,7 @@
    "url": "https://github.com/AgentOps-AI/agentops",
    "owner": "AgentOps-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/140554352?v=4",
-   "stars": 5990,
+   "stars": 5995,
    "forks": 667,
    "open_issues": 209,
    "language": "Python",
@@ -5310,46 +5305,13 @@
    "rank": 163
   },
   {
-   "name": "Awesome-LLM-based-Text2SQL",
-   "full_name": "DEEP-PolyU/Awesome-LLM-based-Text2SQL",
-   "slug": "deep-polyu-awesome-llm-based-text2sql",
-   "url": "https://github.com/DEEP-PolyU/Awesome-LLM-based-Text2SQL",
-   "owner": "DEEP-PolyU",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/76692159?v=4",
-   "stars": 1382,
-   "forks": 130,
-   "open_issues": 2,
-   "language": "",
-   "license": "MIT",
-   "pushed_at": "2026-08-03T00:50:21Z",
-   "created_at": "2025-09-13T16:30:57Z",
-   "description": "[TKDE2025] Next-Generation Database Interfaces: A Survey of LLM-based Text-to-SQL | A curated list of resources (surveys, papers, benchmarks, and opensource projects) on large language model-based text-to-SQL.",
-   "topics": [
-    "awesome",
-    "awesome-text-to-sql",
-    "awesome-text2sql",
-    "database",
-    "large-language-models",
-    "llms",
-    "natual-language-processing",
-    "natural-language-understanding",
-    "nl2sql",
-    "survey",
-    "text-to-sql",
-    "text2sql"
-   ],
-   "category": "Benchmarks",
-   "momentum": 47,
-   "rank": 164
-  },
-  {
    "name": "apo",
    "full_name": "CloudDetail/apo",
    "slug": "clouddetail-apo",
    "url": "https://github.com/CloudDetail/apo",
    "owner": "CloudDetail",
    "owner_avatar": "https://avatars.githubusercontent.com/u/177638107?v=4",
-   "stars": 375,
+   "stars": 376,
    "forks": 53,
    "open_issues": 2,
    "language": "Go",
@@ -5370,7 +5332,7 @@
    ],
    "category": "Observability",
    "momentum": 47,
-   "rank": 165
+   "rank": 164
   },
   {
    "name": "thinkingbox",
@@ -5389,6 +5351,31 @@
    "description": "thinkingbox is a framework for defining tool as MCP servers, running LLM agents against them, and evaluating agent behavior — for offline training-data generation, reinforcement-learning training loops, and model evaluation.",
    "topics": [],
    "category": "Agent Eval",
+   "momentum": 47,
+   "rank": 165
+  },
+  {
+   "name": "promptly",
+   "full_name": "equinor/promptly",
+   "slug": "equinor-promptly",
+   "url": "https://github.com/equinor/promptly",
+   "owner": "equinor",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/525862?v=4",
+   "stars": 30,
+   "forks": 3,
+   "open_issues": 0,
+   "language": "Jupyter Notebook",
+   "license": "CC-BY-4.0",
+   "pushed_at": "2026-11-25T08:57:54Z",
+   "created_at": "2024-02-12T08:08:15Z",
+   "description": "A prompt collection for testing and evaluation of LLMs.",
+   "topics": [
+    "chatgpt",
+    "llm-evaluation",
+    "prompt-engineering",
+    "prompts"
+   ],
+   "category": "Eval Frameworks",
    "momentum": 47,
    "rank": 166
   },
@@ -5450,33 +5437,35 @@
    "rank": 168
   },
   {
-   "name": "pojia-breaker",
-   "full_name": "Justinuse1/pojia-breaker",
-   "slug": "justinuse1-pojia-breaker",
-   "url": "https://github.com/Justinuse1/pojia-breaker",
-   "owner": "Justinuse1",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/122102111?v=4",
-   "stars": 62,
-   "forks": 14,
-   "open_issues": 1,
-   "language": "JavaScript",
+   "name": "Awesome-LLM-based-Text2SQL",
+   "full_name": "DEEP-PolyU/Awesome-LLM-based-Text2SQL",
+   "slug": "deep-polyu-awesome-llm-based-text2sql",
+   "url": "https://github.com/DEEP-PolyU/Awesome-LLM-based-Text2SQL",
+   "owner": "DEEP-PolyU",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/76692159?v=4",
+   "stars": 1382,
+   "forks": 130,
+   "open_issues": 2,
+   "language": "",
    "license": "MIT",
-   "pushed_at": "2026-09-27T07:15:24Z",
-   "created_at": "2026-09-24T03:17:53Z",
-   "description": "Chinese-first LLM jailbreak benchmark & red-team toolkit | 中文LLM安全评测框架 | by POJIA.AI",
+   "pushed_at": "2026-08-03T00:50:21Z",
+   "created_at": "2025-09-13T16:30:57Z",
+   "description": "[TKDE2025] Next-Generation Database Interfaces: A Survey of LLM-based Text-to-SQL | A curated list of resources (surveys, papers, benchmarks, and opensource projects) on large language model-based text-to-SQL.",
    "topics": [
-    "ai-safety",
-    "benchmark",
-    "chinese-nlp",
-    "deepseek",
-    "jailbreak",
-    "llm-evaluation",
-    "llm-security",
-    "prompt-injection",
-    "red-team",
-    "security-research"
+    "awesome",
+    "awesome-text-to-sql",
+    "awesome-text2sql",
+    "database",
+    "large-language-models",
+    "llms",
+    "natual-language-processing",
+    "natural-language-understanding",
+    "nl2sql",
+    "survey",
+    "text-to-sql",
+    "text2sql"
    ],
-   "category": "Red Teaming & Safety",
+   "category": "Benchmarks",
    "momentum": 46,
    "rank": 169
   },
@@ -5522,24 +5511,70 @@
    "rank": 170
   },
   {
-   "name": "redthread",
-   "full_name": "matheusht/redthread",
-   "slug": "matheusht-redthread",
-   "url": "https://github.com/matheusht/redthread",
-   "owner": "matheusht",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/96798246?v=4",
-   "stars": 54,
-   "forks": 6,
-   "open_issues": 22,
-   "language": "Python",
+   "name": "pojia-breaker",
+   "full_name": "Justinuse1/pojia-breaker",
+   "slug": "justinuse1-pojia-breaker",
+   "url": "https://github.com/Justinuse1/pojia-breaker",
+   "owner": "Justinuse1",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/122102111?v=4",
+   "stars": 62,
+   "forks": 15,
+   "open_issues": 1,
+   "language": "JavaScript",
    "license": "MIT",
-   "pushed_at": "2026-10-23T17:57:53Z",
-   "created_at": "2026-03-31T17:20:12Z",
-   "description": "An autonomous red-teaming engine for LLMs. RedThread manages the full security lifecycle: generating adversarial attacks, executing precision evaluations, and synthesizing validated guardrails for safe self-improvement.",
-   "topics": [],
+   "pushed_at": "2026-09-27T07:15:24Z",
+   "created_at": "2026-09-24T03:17:53Z",
+   "description": "Chinese-first LLM jailbreak benchmark & red-team toolkit | 中文LLM安全评测框架 | by POJIA.AI",
+   "topics": [
+    "ai-safety",
+    "benchmark",
+    "chinese-nlp",
+    "deepseek",
+    "jailbreak",
+    "llm-evaluation",
+    "llm-security",
+    "prompt-injection",
+    "red-team",
+    "security-research"
+   ],
    "category": "Red Teaming & Safety",
    "momentum": 45,
    "rank": 171
+  },
+  {
+   "name": "crucible",
+   "full_name": "crucible-security/crucible",
+   "slug": "crucible-security-crucible",
+   "url": "https://github.com/crucible-security/crucible",
+   "owner": "crucible-security",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/277894632?v=4",
+   "stars": 52,
+   "forks": 32,
+   "open_issues": 21,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-10-25T11:19:00Z",
+   "created_at": "2026-04-20T21:54:13Z",
+   "description": "pytest for AI agents - Autonomous red-teaming, behavioral monitoring & security testing for LLM agents",
+   "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "ai-security",
+    "edulinkup",
+    "elusoc",
+    "hacktoberfest",
+    "llm",
+    "llm-security",
+    "owasp",
+    "prompt-injection",
+    "python",
+    "red-team",
+    "red-teaming",
+    "security-testing"
+   ],
+   "category": "Observability",
+   "momentum": 45,
+   "rank": 172
   },
   {
    "name": "LLM-Engineers-Handbook",
@@ -5548,8 +5583,8 @@
    "url": "https://github.com/PacktPublishing/LLM-Engineers-Handbook",
    "owner": "PacktPublishing",
    "owner_avatar": "https://avatars.githubusercontent.com/u/10974906?v=4",
-   "stars": 5464,
-   "forks": 1350,
+   "stars": 5470,
+   "forks": 1352,
    "open_issues": 36,
    "language": "Python",
    "license": "MIT",
@@ -5569,7 +5604,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 44,
-   "rank": 172
+   "rank": 173
   },
   {
    "name": "dsh-design-qa",
@@ -5602,7 +5637,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 44,
-   "rank": 173
+   "rank": 174
   },
   {
    "name": "prompt-evaluation-framework",
@@ -5632,30 +5667,6 @@
    ],
    "category": "Benchmarks",
    "momentum": 44,
-   "rank": 174
-  },
-  {
-   "name": "leva",
-   "full_name": "kieranklaassen/leva",
-   "slug": "kieranklaassen-leva",
-   "url": "https://github.com/kieranklaassen/leva",
-   "owner": "kieranklaassen",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/209089?v=4",
-   "stars": 148,
-   "forks": 9,
-   "open_issues": 6,
-   "language": "Ruby",
-   "license": "MIT",
-   "pushed_at": "2026-09-13T01:19:33Z",
-   "created_at": "2024-08-13T17:41:18Z",
-   "description": "LLM Evaluation Framework for Rails apps to be used with production data.",
-   "topics": [
-    "llm",
-    "llm-evaluation",
-    "ruby-on-rails"
-   ],
-   "category": "Eval Frameworks",
-   "momentum": 43,
    "rank": 175
   },
   {
@@ -5738,7 +5749,7 @@
    "url": "https://github.com/THUDM/AgentBench",
    "owner": "THUDM",
    "owner_avatar": "https://avatars.githubusercontent.com/u/48590610?v=4",
-   "stars": 3845,
+   "stars": 3846,
    "forks": 297,
    "open_issues": 81,
    "language": "Python",
@@ -5755,6 +5766,30 @@
    "category": "Agent Eval",
    "momentum": 42,
    "rank": 178
+  },
+  {
+   "name": "leva",
+   "full_name": "kieranklaassen/leva",
+   "slug": "kieranklaassen-leva",
+   "url": "https://github.com/kieranklaassen/leva",
+   "owner": "kieranklaassen",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/209089?v=4",
+   "stars": 148,
+   "forks": 9,
+   "open_issues": 6,
+   "language": "Ruby",
+   "license": "MIT",
+   "pushed_at": "2026-09-13T01:19:33Z",
+   "created_at": "2024-08-13T17:41:18Z",
+   "description": "LLM Evaluation Framework for Rails apps to be used with production data.",
+   "topics": [
+    "llm",
+    "llm-evaluation",
+    "ruby-on-rails"
+   ],
+   "category": "Eval Frameworks",
+   "momentum": 42,
+   "rank": 179
   },
   {
    "name": "Eval",
@@ -5778,7 +5813,7 @@
    ],
    "category": "Reasoning",
    "momentum": 42,
-   "rank": 179
+   "rank": 180
   },
   {
    "name": "prompt-evaluation",
@@ -5804,7 +5839,7 @@
    ],
    "category": "Eval Frameworks",
    "momentum": 42,
-   "rank": 180
+   "rank": 181
   },
   {
    "name": "LLMZoo",
@@ -5824,7 +5859,7 @@
    "topics": [],
    "category": "Benchmarks",
    "momentum": 41,
-   "rank": 181
+   "rank": 182
   },
   {
    "name": "skill",
@@ -5844,7 +5879,7 @@
    "topics": [],
    "category": "Agent Eval",
    "momentum": 41,
-   "rank": 182
+   "rank": 183
   },
   {
    "name": "industrial-general-rag",
@@ -5864,7 +5899,7 @@
    "topics": [],
    "category": "RAG Eval",
    "momentum": 41,
-   "rank": 183
+   "rank": 184
   },
   {
    "name": "MingLi-Bench",
@@ -5873,8 +5908,8 @@
    "url": "https://github.com/DestinyLinker/MingLi-Bench",
    "owner": "DestinyLinker",
    "owner_avatar": "https://avatars.githubusercontent.com/u/227604965?v=4",
-   "stars": 2645,
-   "forks": 372,
+   "stars": 2650,
+   "forks": 373,
    "open_issues": 3,
    "language": "Python",
    "license": "MIT",
@@ -5884,7 +5919,7 @@
    "topics": [],
    "category": "Benchmarks",
    "momentum": 40,
-   "rank": 184
+   "rank": 185
   },
   {
    "name": "uptrain",
@@ -5893,9 +5928,9 @@
    "url": "https://github.com/uptrain-ai/uptrain",
    "owner": "uptrain-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/114582870?v=4",
-   "stars": 2366,
-   "forks": 204,
-   "open_issues": 66,
+   "stars": 2365,
+   "forks": 205,
+   "open_issues": 67,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2024-08-18T13:30:44Z",
@@ -5919,7 +5954,7 @@
    ],
    "category": "Observability",
    "momentum": 40,
-   "rank": 185
+   "rank": 186
   },
   {
    "name": "graph-rag-agent",
@@ -5951,7 +5986,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 40,
-   "rank": 186
+   "rank": 187
   },
   {
    "name": "EmoLLM",
@@ -5978,7 +6013,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 40,
-   "rank": 187
+   "rank": 188
   },
   {
    "name": "QwenFeat-Vocal-Score",
@@ -5998,7 +6033,7 @@
    "topics": [],
    "category": "Eval Frameworks",
    "momentum": 40,
-   "rank": 188
+   "rank": 189
   },
   {
    "name": "evaluation-guidebook",
@@ -6007,7 +6042,7 @@
    "url": "https://github.com/huggingface/evaluation-guidebook",
    "owner": "huggingface",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-   "stars": 2179,
+   "stars": 2180,
    "forks": 126,
    "open_issues": 6,
    "language": "Jupyter Notebook",
@@ -6026,7 +6061,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 39,
-   "rank": 189
+   "rank": 190
   },
   {
    "name": "GPU-Benchmarks-on-LLM-Inference",
@@ -6046,7 +6081,7 @@
    "topics": [],
    "category": "Benchmarks",
    "momentum": 39,
-   "rank": 190
+   "rank": 191
   },
   {
    "name": "trench",
@@ -6055,7 +6090,7 @@
    "url": "https://github.com/FrigadeHQ/trench",
    "owner": "FrigadeHQ",
    "owner_avatar": "https://avatars.githubusercontent.com/u/117952255?v=4",
-   "stars": 1681,
+   "stars": 1682,
    "forks": 66,
    "open_issues": 3,
    "language": "TypeScript",
@@ -6087,7 +6122,7 @@
    ],
    "category": "Observability",
    "momentum": 38,
-   "rank": 191
+   "rank": 192
   },
   {
    "name": "FuzzyAI",
@@ -6096,7 +6131,7 @@
    "url": "https://github.com/cyberark/FuzzyAI",
    "owner": "cyberark",
    "owner_avatar": "https://avatars.githubusercontent.com/u/30869256?v=4",
-   "stars": 1622,
+   "stars": 1623,
    "forks": 223,
    "open_issues": 6,
    "language": "Jupyter Notebook",
@@ -6118,7 +6153,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 38,
-   "rank": 192
+   "rank": 193
   },
   {
    "name": "modelpointer",
@@ -6138,7 +6173,7 @@
    "topics": [],
    "category": "Observability",
    "momentum": 38,
-   "rank": 193
+   "rank": 194
   },
   {
    "name": "llm-colosseum",
@@ -6163,7 +6198,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 37,
-   "rank": 194
+   "rank": 195
   },
   {
    "name": "SWELancer-Benchmark",
@@ -6183,7 +6218,7 @@
    "topics": [],
    "category": "Coding Eval",
    "momentum": 37,
-   "rank": 195
+   "rank": 196
   },
   {
    "name": "KernelBench",
@@ -6210,7 +6245,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 37,
-   "rank": 196
+   "rank": 197
   },
   {
    "name": "text-to-lora",
@@ -6236,7 +6271,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 37,
-   "rank": 197
+   "rank": 198
   },
   {
    "name": "PaperGuru-Benchmark",
@@ -6256,7 +6291,7 @@
    "topics": [],
    "category": "Agent Eval",
    "momentum": 37,
-   "rank": 198
+   "rank": 199
   },
   {
    "name": "langtrace",
@@ -6265,7 +6300,7 @@
    "url": "https://github.com/Scale3-Labs/langtrace",
    "owner": "Scale3-Labs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/110545750?v=4",
-   "stars": 1238,
+   "stars": 1239,
    "forks": 128,
    "open_issues": 2,
    "language": "TypeScript",
@@ -6291,7 +6326,7 @@
    ],
    "category": "Observability",
    "momentum": 36,
-   "rank": 199
+   "rank": 200
   },
   {
    "name": "prometheus-eval",
@@ -6300,7 +6335,7 @@
    "url": "https://github.com/prometheus-eval/prometheus-eval",
    "owner": "prometheus-eval",
    "owner_avatar": "https://avatars.githubusercontent.com/u/167460660?v=4",
-   "stars": 1126,
+   "stars": 1127,
    "forks": 68,
    "open_issues": 14,
    "language": "Python",
@@ -6321,7 +6356,7 @@
    ],
    "category": "Eval Frameworks",
    "momentum": 36,
-   "rank": 200
+   "rank": 201
   },
   {
    "name": "llmperf",
@@ -6341,7 +6376,7 @@
    "topics": [],
    "category": "Benchmarks",
    "momentum": 36,
-   "rank": 201
+   "rank": 202
   },
   {
    "name": "yet-another-applied-llm-benchmark",
@@ -6361,7 +6396,7 @@
    "topics": [],
    "category": "Benchmarks",
    "momentum": 36,
-   "rank": 202
+   "rank": 203
   },
   {
    "name": "llm-systems-engineering-roadmap",
@@ -6370,7 +6405,7 @@
    "url": "https://github.com/h9-tec/llm-systems-engineering-roadmap",
    "owner": "h9-tec",
    "owner_avatar": "https://avatars.githubusercontent.com/u/61054142?v=4",
-   "stars": 211,
+   "stars": 212,
    "forks": 28,
    "open_issues": 1,
    "language": "",
@@ -6381,7 +6416,7 @@
    "topics": [],
    "category": "RAG Eval",
    "momentum": 36,
-   "rank": 203
+   "rank": 204
   },
   {
    "name": "Rubric4Setwise",
@@ -6390,7 +6425,7 @@
    "url": "https://github.com/Rubric4Setwise/Rubric4Setwise",
    "owner": "Rubric4Setwise",
    "owner_avatar": "https://avatars.githubusercontent.com/u/307132082?v=4",
-   "stars": 194,
+   "stars": 191,
    "forks": 1,
    "open_issues": 1,
    "language": "Python",
@@ -6401,7 +6436,7 @@
    "topics": [],
    "category": "RAG Eval",
    "momentum": 36,
-   "rank": 204
+   "rank": 205
   },
   {
    "name": "Mind2Web",
@@ -6421,7 +6456,7 @@
    "topics": [],
    "category": "Agent Eval",
    "momentum": 35,
-   "rank": 205
+   "rank": 206
   },
   {
    "name": "langkit",
@@ -6449,7 +6484,7 @@
    ],
    "category": "Observability",
    "momentum": 35,
-   "rank": 206
+   "rank": 207
   },
   {
    "name": "ATLAS",
@@ -6469,7 +6504,7 @@
    "topics": [],
    "category": "Benchmarks",
    "momentum": 35,
-   "rank": 207
+   "rank": 208
   },
   {
    "name": "multivon-eval",
@@ -6502,7 +6537,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 35,
-   "rank": 208
+   "rank": 209
   },
   {
    "name": "web-codegen-scorer",
@@ -6527,7 +6562,7 @@
    ],
    "category": "Coding Eval",
    "momentum": 34,
-   "rank": 209
+   "rank": 210
   },
   {
    "name": "contoso-chat",
@@ -6561,7 +6596,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 34,
-   "rank": 210
+   "rank": 211
   },
   {
    "name": "ARES",
@@ -6581,7 +6616,7 @@
    "topics": [],
    "category": "RAG Eval",
    "momentum": 34,
-   "rank": 211
+   "rank": 212
   },
   {
    "name": "android-bench",
@@ -6601,7 +6636,7 @@
    "topics": [],
    "category": "Benchmarks",
    "momentum": 34,
-   "rank": 212
+   "rank": 213
   },
   {
    "name": "ai-runtime-lab",
@@ -6642,7 +6677,7 @@
    ],
    "category": "Observability",
    "momentum": 34,
-   "rank": 213
+   "rank": 214
   },
   {
    "name": "oss-llmops-stack",
@@ -6676,7 +6711,7 @@
    ],
    "category": "Observability",
    "momentum": 34,
-   "rank": 214
+   "rank": 215
   },
   {
    "name": "Awesome-LLM-Eval",
@@ -6687,7 +6722,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/35061855?v=4",
    "stars": 663,
    "forks": 129,
-   "open_issues": 91,
+   "open_issues": 90,
    "language": "",
    "license": "MIT",
    "pushed_at": "2025-11-24T01:59:12Z",
@@ -6716,7 +6751,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 33,
-   "rank": 215
+   "rank": 216
   },
   {
    "name": "RAG-Driven-Generative-AI",
@@ -6756,7 +6791,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 33,
-   "rank": 216
+   "rank": 217
   },
   {
    "name": "OpenRedTeaming",
@@ -6783,7 +6818,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 33,
-   "rank": 217
+   "rank": 218
   },
   {
    "name": "Axon",
@@ -6792,7 +6827,7 @@
    "url": "https://github.com/langchain-tracer/Axon",
    "owner": "langchain-tracer",
    "owner_avatar": "https://avatars.githubusercontent.com/u/237815469?v=4",
-   "stars": 92,
+   "stars": 93,
    "forks": 4,
    "open_issues": 11,
    "language": "TypeScript",
@@ -6815,7 +6850,7 @@
    ],
    "category": "Observability",
    "momentum": 33,
-   "rank": 218
+   "rank": 219
   },
   {
    "name": "GraphRAG-Benchmark",
@@ -6843,7 +6878,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 32,
-   "rank": 219
+   "rank": 220
   },
   {
    "name": "openllmetry-js",
@@ -6878,7 +6913,7 @@
    ],
    "category": "Observability",
    "momentum": 32,
-   "rank": 220
+   "rank": 221
   },
   {
    "name": "moonshot",
@@ -6904,7 +6939,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 30,
-   "rank": 221
+   "rank": 222
   },
   {
    "name": "cryptex-oss",
@@ -6924,7 +6959,7 @@
    "topics": [],
    "category": "Red Teaming & Safety",
    "momentum": 30,
-   "rank": 222
+   "rank": 223
   },
   {
    "name": "HackSynth",
@@ -6952,7 +6987,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 30,
-   "rank": 223
+   "rank": 224
   },
   {
    "name": "AI-penetration-testing",
@@ -6981,7 +7016,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 30,
-   "rank": 224
+   "rank": 225
   },
   {
    "name": "awesome-red-teaming-llms",
@@ -7010,7 +7045,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 30,
-   "rank": 225
+   "rank": 226
   },
   {
    "name": "athina-evals",
@@ -7038,38 +7073,6 @@
     "llmops"
    ],
    "category": "Eval Frameworks",
-   "momentum": 29,
-   "rank": 226
-  },
-  {
-   "name": "nexa-gauge",
-   "full_name": "harnexa/nexa-gauge",
-   "slug": "harnexa-nexa-gauge",
-   "url": "https://github.com/harnexa/nexa-gauge",
-   "owner": "harnexa",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/277560842?v=4",
-   "stars": 40,
-   "forks": 13,
-   "open_issues": 4,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-08-03T09:25:37Z",
-   "created_at": "2026-03-12T06:26:36Z",
-   "description": "An graph-eval framework for LLM's",
-   "topics": [
-    "blue-score",
-    "geval",
-    "grounding",
-    "llm",
-    "llm-eval",
-    "llm-evaluation-framework",
-    "llm-judge",
-    "ranking-algorithm",
-    "redteam",
-    "relevance-scoring",
-    "rouge-metric"
-   ],
-   "category": "Red Teaming & Safety",
    "momentum": 29,
    "rank": 227
   },
@@ -7100,7 +7103,7 @@
    "url": "https://github.com/SuYxh/chatgpt-web-sea",
    "owner": "SuYxh",
    "owner_avatar": "https://avatars.githubusercontent.com/u/46957352?v=4",
-   "stars": 259,
+   "stars": 258,
    "forks": 52,
    "open_issues": 1,
    "language": "Vue",
@@ -7172,6 +7175,38 @@
    "rank": 231
   },
   {
+   "name": "nexa-gauge",
+   "full_name": "harnexa/nexa-gauge",
+   "slug": "harnexa-nexa-gauge",
+   "url": "https://github.com/harnexa/nexa-gauge",
+   "owner": "harnexa",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/277560842?v=4",
+   "stars": 40,
+   "forks": 13,
+   "open_issues": 4,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-08-03T09:25:37Z",
+   "created_at": "2026-03-12T06:26:36Z",
+   "description": "An graph-eval framework for LLM's",
+   "topics": [
+    "blue-score",
+    "geval",
+    "grounding",
+    "llm",
+    "llm-eval",
+    "llm-evaluation-framework",
+    "llm-judge",
+    "ranking-algorithm",
+    "redteam",
+    "relevance-scoring",
+    "rouge-metric"
+   ],
+   "category": "Red Teaming & Safety",
+   "momentum": 28,
+   "rank": 232
+  },
+  {
    "name": "sample-getting-started-with-strands-agents-course",
    "full_name": "aws-samples/sample-getting-started-with-strands-agents-course",
    "slug": "aws-samples-sample-getting-started-with-strands-agents-course",
@@ -7198,7 +7233,7 @@
    ],
    "category": "Observability",
    "momentum": 27,
-   "rank": 232
+   "rank": 233
   },
   {
    "name": "eval-dev-quality",
@@ -7224,7 +7259,7 @@
    ],
    "category": "Coding Eval",
    "momentum": 27,
-   "rank": 233
+   "rank": 234
   },
   {
    "name": "-L-",
@@ -7244,7 +7279,7 @@
    "topics": [],
    "category": "Observability",
    "momentum": 26,
-   "rank": 234
+   "rank": 235
   },
   {
    "name": "ParroT",
@@ -7275,7 +7310,7 @@
    ],
    "category": "Eval Frameworks",
    "momentum": 26,
-   "rank": 235
+   "rank": 236
   },
   {
    "name": "artkit",
@@ -7303,7 +7338,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 26,
-   "rank": 236
+   "rank": 237
   },
   {
    "name": "rageval",
@@ -7327,7 +7362,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 26,
-   "rank": 237
+   "rank": 238
   },
   {
    "name": "example-rag-app",
@@ -7351,7 +7386,7 @@
    ],
    "category": "Observability",
    "momentum": 26,
-   "rank": 238
+   "rank": 239
   },
   {
    "name": "Awesome-LLM-Red-Teaming",
@@ -7385,7 +7420,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 26,
-   "rank": 239
+   "rank": 240
   },
   {
    "name": "llemonstack",
@@ -7405,7 +7440,7 @@
    "topics": [],
    "category": "Observability",
    "momentum": 25,
-   "rank": 240
+   "rank": 241
   },
   {
    "name": "sparse-frontier",
@@ -7425,7 +7460,7 @@
    "topics": [],
    "category": "Eval Frameworks",
    "momentum": 25,
-   "rank": 241
+   "rank": 242
   },
   {
    "name": "llmkit",
@@ -7445,7 +7480,7 @@
    "topics": [],
    "category": "Eval Frameworks",
    "momentum": 25,
-   "rank": 242
+   "rank": 243
   },
   {
    "name": "mobius-llm-adversity",
@@ -7465,7 +7500,7 @@
    "topics": [],
    "category": "Red Teaming & Safety",
    "momentum": 25,
-   "rank": 243
+   "rank": 244
   },
   {
    "name": "gandalf-llm-pentester",
@@ -7485,7 +7520,7 @@
    "topics": [],
    "category": "Red Teaming & Safety",
    "momentum": 24,
-   "rank": 244
+   "rank": 245
   },
   {
    "name": "RAGEval",
@@ -7505,7 +7540,7 @@
    "topics": [],
    "category": "RAG Eval",
    "momentum": 24,
-   "rank": 245
+   "rank": 246
   },
   {
    "name": "raga-llm-hub",
@@ -7530,7 +7565,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 24,
-   "rank": 246
+   "rank": 247
   },
   {
    "name": "llm-jeopardy",
@@ -7550,7 +7585,7 @@
    "topics": [],
    "category": "Eval Frameworks",
    "momentum": 24,
-   "rank": 247
+   "rank": 248
   },
   {
    "name": "autoarena",
@@ -7578,7 +7613,7 @@
    ],
    "category": "RAG Eval",
    "momentum": 24,
-   "rank": 248
+   "rank": 249
   },
   {
    "name": "web2code",
@@ -7598,7 +7633,7 @@
    "topics": [],
    "category": "Coding Eval",
    "momentum": 24,
-   "rank": 249
+   "rank": 250
   },
   {
    "name": "redteam-ai-benchmark",
@@ -7631,42 +7666,6 @@
     "redteaming"
    ],
    "category": "Red Teaming & Safety",
-   "momentum": 24,
-   "rank": 250
-  },
-  {
-   "name": "evalcore",
-   "full_name": "Eval-core/evalcore",
-   "slug": "eval-core-evalcore",
-   "url": "https://github.com/Eval-core/evalcore",
-   "owner": "Eval-core",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/306051663?v=4",
-   "stars": 19,
-   "forks": 4,
-   "open_issues": 12,
-   "language": "Rust",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-07-26T05:18:25Z",
-   "created_at": "2026-07-17T03:26:45Z",
-   "description": "Snapshot testing for LLM apps and agents, built to run locally and block regressions in CI.",
-   "topics": [
-    "ci",
-    "ci-cd",
-    "cicd",
-    "evaluation",
-    "evaluation-framework",
-    "llm",
-    "llm-eval",
-    "llm-evaluation",
-    "llm-evaluation-framework",
-    "llmops",
-    "prompt-engineering",
-    "prompt-testing",
-    "prompts",
-    "rag",
-    "testing"
-   ],
-   "category": "RAG Eval",
    "momentum": 24,
    "rank": 251
   },
@@ -7887,6 +7886,42 @@
    "rank": 258
   },
   {
+   "name": "evalcore",
+   "full_name": "Eval-core/evalcore",
+   "slug": "eval-core-evalcore",
+   "url": "https://github.com/Eval-core/evalcore",
+   "owner": "Eval-core",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/306051663?v=4",
+   "stars": 19,
+   "forks": 4,
+   "open_issues": 12,
+   "language": "Rust",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-07-26T05:18:25Z",
+   "created_at": "2026-07-17T03:26:45Z",
+   "description": "Snapshot testing for LLM apps and agents, built to run locally and block regressions in CI.",
+   "topics": [
+    "ci",
+    "ci-cd",
+    "cicd",
+    "evaluation",
+    "evaluation-framework",
+    "llm",
+    "llm-eval",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "llmops",
+    "prompt-engineering",
+    "prompt-testing",
+    "prompts",
+    "rag",
+    "testing"
+   ],
+   "category": "RAG Eval",
+   "momentum": 23,
+   "rank": 259
+  },
+  {
    "name": "llm-eval-simple",
    "full_name": "grigio/llm-eval-simple",
    "slug": "grigio-llm-eval-simple",
@@ -7908,7 +7943,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 22,
-   "rank": 259
+   "rank": 260
   },
   {
    "name": "ruby_llm-tribunal",
@@ -7928,7 +7963,7 @@
    "topics": [],
    "category": "Red Teaming & Safety",
    "momentum": 22,
-   "rank": 260
+   "rank": 261
   },
   {
    "name": "CATArena",
@@ -7948,7 +7983,7 @@
    "topics": [],
    "category": "Agent Eval",
    "momentum": 22,
-   "rank": 261
+   "rank": 262
   },
   {
    "name": "acceptance-bench",
@@ -7968,7 +8003,7 @@
    "topics": [],
    "category": "Eval Frameworks",
    "momentum": 22,
-   "rank": 262
+   "rank": 263
   },
   {
    "name": "Jailjudge",
@@ -7988,7 +8023,7 @@
    "topics": [],
    "category": "Red Teaming & Safety",
    "momentum": 22,
-   "rank": 263
+   "rank": 264
   },
   {
    "name": "EvoSynth",
@@ -8014,7 +8049,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 21,
-   "rank": 264
+   "rank": 265
   },
   {
    "name": "rulm-sbs2",
@@ -8037,7 +8072,7 @@
    ],
    "category": "Eval Frameworks",
    "momentum": 21,
-   "rank": 265
+   "rank": 266
   },
   {
    "name": "Oversight",
@@ -8067,7 +8102,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 21,
-   "rank": 266
+   "rank": 267
   },
   {
    "name": "multinear",
@@ -8096,7 +8131,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 20,
-   "rank": 267
+   "rank": 268
   },
   {
    "name": "super_pe_evaluation",
@@ -8116,7 +8151,7 @@
    "topics": [],
    "category": "Benchmarks",
    "momentum": 20,
-   "rank": 268
+   "rank": 269
   },
   {
    "name": "ollama-multirun",
@@ -8148,7 +8183,7 @@
    ],
    "category": "Eval Frameworks",
    "momentum": 20,
-   "rank": 269
+   "rank": 270
   },
   {
    "name": "prompto",
@@ -8181,7 +8216,7 @@
    ],
    "category": "Eval Frameworks",
    "momentum": 19,
-   "rank": 270
+   "rank": 271
   },
   {
    "name": "dbt-llm-evals",
@@ -8216,7 +8251,7 @@
    ],
    "category": "Observability",
    "momentum": 18,
-   "rank": 271
+   "rank": 272
   },
   {
    "name": "vibraniumdome",
@@ -8256,7 +8291,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 18,
-   "rank": 272
+   "rank": 273
   },
   {
    "name": "structured-outputs",
@@ -8285,7 +8320,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 17,
-   "rank": 273
+   "rank": 274
   },
   {
    "name": "repoagentbench",
@@ -8317,7 +8352,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 17,
-   "rank": 274
+   "rank": 275
   },
   {
    "name": "ai-product-bench",
@@ -8341,7 +8376,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 16,
-   "rank": 275
+   "rank": 276
   },
   {
    "name": "llm-comparison-backend",
@@ -8368,7 +8403,7 @@
    ],
    "category": "Eval Frameworks",
    "momentum": 16,
-   "rank": 276
+   "rank": 277
   },
   {
    "name": "realign",
@@ -8402,7 +8437,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 15,
-   "rank": 277
+   "rank": 278
   },
   {
    "name": "prompt-optimizer-skill",
@@ -8431,7 +8466,7 @@
    ],
    "category": "Red Teaming & Safety",
    "momentum": 15,
-   "rank": 278
+   "rank": 279
   },
   {
    "name": "OpenSkillEval",
@@ -8457,7 +8492,7 @@
    ],
    "category": "Agent Eval",
    "momentum": 15,
-   "rank": 279
+   "rank": 280
   },
   {
    "name": "llm-coup",
@@ -8489,7 +8524,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 14,
-   "rank": 280
+   "rank": 281
   },
   {
    "name": "eval-tool",
@@ -8509,7 +8544,7 @@
    "topics": [],
    "category": "Eval Frameworks",
    "momentum": 13,
-   "rank": 281
+   "rank": 282
   },
   {
    "name": "scenarios",
@@ -8536,7 +8571,7 @@
    ],
    "category": "Benchmarks",
    "momentum": 13,
-   "rank": 282
+   "rank": 283
   },
   {
    "name": "GuessArena",
@@ -8571,7 +8606,7 @@
    ],
    "category": "Reasoning",
    "momentum": 12,
-   "rank": 283
+   "rank": 284
   }
  ]
 }
